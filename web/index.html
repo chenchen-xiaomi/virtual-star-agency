@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>虚拟明星经纪平台 · Virtual Star Agency</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="mark">◆</span><div><strong>LUMIÈRE</strong><small>VIRTUAL STAR AGENCY · 虚拟明星经纪平台</small></div></div>
+  <nav id="nav">
+    <button data-view="stage" class="on">造型台 <i>STAGE</i></button>
+    <button data-view="artists">艺人部 <i>ARTISTS</i></button>
+    <button data-view="scout">星探台 <i>SCOUT</i></button>
+    <button data-view="reference">参考资产库 <i>ARCHIVE</i></button>
+    <button data-view="qc">品控部 <i>QC</i></button>
+    <button data-view="gigs">通告大厅 <i>GIGS</i></button>
+  </nav>
+  <button id="openSettings" class="ghost">模型设置</button>
+</header>
+
+<main>
+<!-- 造型台 -->
+<section id="view-stage" class="view on">
+  <div class="stage" id="stage">
+    <div class="spotlight"></div><div class="dust"></div>
+    <div class="orbit"></div>
+    <aside class="stage-info">
+      <p class="eyebrow">AI VIRTUAL ARTIST</p>
+      <h1 id="starName">沈雾岚</h1>
+      <p id="starMeta" class="meta"></p>
+      <p id="starPersona" class="persona"></p>
+      <p class="honest">舞台为半圆 5 关键帧 + 镜像补全的旋转检视；未生成定妆帧时显示档案袋占位，不冒充真人照片。</p>
+    </aside>
+    <div class="figure-wrap" id="figureWrap" title="拖动旋转">
+      <div class="figure" id="figure"><span id="figureInitial">沈</span><small id="figureState">待定妆 · 档案袋</small></div>
+      <button class="hotspot" data-part="脸" style="top:12%;left:56%">●<em>脸</em></button>
+      <button class="hotspot" data-part="发型" style="top:6%;left:38%">●<em>发型</em></button>
+      <button class="hotspot" data-part="服装" style="top:48%;left:64%">●<em>服装</em></button>
+      <button class="hotspot" data-part="鞋包" style="top:88%;left:60%">●<em>鞋包</em></button>
+    </div>
+    <div class="pedestal"></div>
+    <div class="angle-read"><span id="angle">0°</span><small id="frameNote">0° 正面关键帧</small></div>
+    <div class="float-card fc1"><small>造型档案</small><b id="lookName">默认造型</b><span id="lookRecipe">未组装配方</span></div>
+    <div class="float-card fc2"><small>资产状态</small><b id="assetState">待定妆</b><span>一致性：未体检</span></div>
+    <div class="console">
+      <span>登场模式</span><button data-pose="入场">入场</button><button data-pose="定点">定点</button>
+      <button data-pose="挥手">挥手</button><button data-pose="转身">转身</button><button data-pose="收尾">收尾</button>
+      <input id="angleRange" type="range" min="0" max="359" value="0" aria-label="旋转角度">
+      <button id="autoRotate">自动旋转</button><button id="snapshot">快照</button>
+      <button id="applyLook" class="gold">应用造型</button>
+    </div>
+    <aside class="drawer" id="drawer">
+      <div class="drawer-head"><div><h2>造型抽屉</h2><small>STYLING DRAWER</small></div><button id="closeDrawer">×</button></div>
+      <div class="drawer-tabs" id="drawerTabs"></div>
+      <div class="drawer-grid" id="drawerGrid"></div>
+      <p class="honest">点选加入配方；参考图未生成的条目明确标注待生成。</p>
+    </aside>
+  </div>
+</section>
+
+<section id="view-artists" class="view paper">
+  <div class="page-head"><div><p class="eyebrow dark">ARTISTS</p><h2>艺人部 · 100 位 AI 明星</h2></div>
+  <div class="tools"><input id="artistSearch" placeholder="搜索艺名/气质/赛道"><select id="trackFilter"><option value="">全部赛道</option></select></div></div>
+  <p class="honest dark">全部纯虚构档案；定妆照未生成的显示档案袋封面，不用占位图冒充。</p>
+  <div id="artistGrid" class="artist-grid"></div>
+</section>
+
+<section id="view-scout" class="view paper">
+  <div class="page-head"><div><p class="eyebrow dark">SCOUT</p><h2>星探台</h2></div></div>
+  <div class="panel">
+    <label>赛道 <select id="scoutTrack"></select></label>
+    <label>角色小传 <textarea id="scoutBrief" rows="4" placeholder="例如：28岁都市短剧女主，外柔内刚，标志特征高马尾"></textarea></label>
+    <button id="scoutGen" class="gold">AI 生成候选人</button>
+    <p class="honest dark" id="scoutHint">未配置模型时不会冒充 AI，请先到「模型设置」填写你自己的接口与 Key。</p>
+    <div id="scoutOut" class="ai-out"></div>
+  </div>
+</section>
+
+<section id="view-reference" class="view paper">
+  <div class="page-head"><div><p class="eyebrow dark">ARCHIVE</p><h2>参考资产库</h2></div>
+  <div class="tools"><input id="refSearch" placeholder="跨类搜索"></div></div>
+  <div id="refCats" class="chips"></div>
+  <div id="refGrid" class="ref-grid"></div>
+</section>
+
+<section id="view-qc" class="view paper">
+  <div class="page-head"><div><p class="eyebrow dark">QUALITY</p><h2>品控部</h2></div></div>
+  <div class="panel"><p>对当前明星做六维一致性体检（身份/造型/角度/站姿/背景/合规）。需要已配置模型；未配置时明确提示，不生成假分数。</p>
+  <button id="qcRun" class="gold">开始体检</button><div id="qcOut" class="ai-out"></div></div>
+</section>
+
+<section id="view-gigs" class="view paper">
+  <div class="page-head"><div><p class="eyebrow dark">GIGS</p><h2>通告大厅</h2></div></div>
+  <p class="honest dark">以下为示例通告（明确标注），用于演示接单流程。</p>
+  <div id="gigGrid" class="gig-grid"></div>
+</section>
+</main>
+
+<dialog id="settings">
+  <form method="dialog" class="settings">
+    <h2>模型设置（BYOK）</h2>
+    <p>接口地址由你自填并确认目的地；Key 只存本浏览器，经请求头转发，服务端不存储。</p>
+    <label>接口地址 Base URL <input id="cfgBase" placeholder="https://your-provider.example/v1"></label>
+    <label>API Key <input id="cfgKey" type="password" autocomplete="off"></label>
+    <label>模型名 <input id="cfgModel" placeholder="model-name"></label>
+    <label class="check"><input type="checkbox" id="cfgConfirm"> 我确认将 Key 发送到上述地址的主机</label>
+    <div class="row"><button type="button" id="testConn">测试连接</button><button type="button" id="saveCfg" class="gold">保存</button><button value="close">关闭</button></div>
+    <p id="cfgMsg" class="honest"></p>
+  </form>
+</dialog>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body></html>

@@ -37,12 +37,37 @@ AI 演员资产平台：用户在平台上完成精美的 AI 虚拟明星演员�
 - 如实标注：360° 为基于定妆照的旋转预览而非真 3D 模型；服装动态试衣为概念演示；
   参考条目为自有概念卡，不使用第三方图库图片。
 
+## 代码与运行
+
+应用代码在本仓库内（无构建、静态托管）：
+
+- `web/` 前端：`index.html` / `styles.css` / `app.js`，数据在 `web/data/roster.json`（100 位明星，由 `docs/STAR_ROSTER_100.md` 提取）与 `web/data/reference.json`（参考资产库十二类条目）。
+- `functions/api/` Cloudflare Pages Functions：`health` / `models` / `chat` / `generate`，BYOK 转发——Key 只存用户浏览器、经请求头转发、服务端不存储；接口地址由用户自填并确认目的地。
+- 功能：360 造型台（半圆 5 帧 + 镜像补全、拖动旋转、热区、造型抽屉、登场控制台）、100 位明星名册、统一参考资产库十二类、星探台、品控部、通告大厅（示例通告明确标注）。未配置模型时明确提示去设置，不冒充 AI；未生成定妆照/参考图的条目明确标注待生成。
+
+本地运行（静态预览，AI 接口需 Pages Functions 环境）：
+
+```bash
+python3 -m http.server 8788 --directory web
+# 打开 http://127.0.0.1:8788
+```
+
+部署到 Cloudflare Pages（带 BYOK 转发）：
+
+```bash
+npx wrangler pages deploy web
+# functions/ 会随 Pages 项目自动部署为 /api/*
+```
+
 ## 文档
 
 - [产品设计](docs/PRODUCT.md)
 - [工作台架构](docs/ARCHITECTURE.md)
 - [竞品盘点](docs/COMPETITORS.md)
 - [路线图](docs/ROADMAP.md)
+- [100 位明星名册](docs/STAR_ROSTER_100.md)
+- [UI 设计](docs/UI_DESIGN.md) · [造型台规格](docs/STYLING_STAGE.md) · [舞台规格](docs/STAGE_SPEC.md)
+- [参考库管线](docs/REFERENCE_LIBRARY.md) · [验证变现包](docs/VALIDATION.md)
 
 ## 参考项目（借形态与机制，不复制代码与素材）
 
