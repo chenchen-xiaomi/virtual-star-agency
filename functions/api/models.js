@@ -1,2 +1,11 @@
-import{json,callModel}from"./_shared.js";
-export async function onRequestGet({request}){try{const d=await callModel(request,"/models");return json({models:(d.data||[]).map(m=>m.id)})}catch(e){return json({error:e.message},400)}}
+import { json, errorResponse, callModel } from "./_shared.js";
+
+// GET /api/models -> { models: [id...] }（同时用作 BYOK 测试连接）
+export async function onRequestGet({ request }) {
+  try {
+    const data = await callModel(request, "/models");
+    return json({ models: (data.data || []).map((model) => model.id) });
+  } catch (error) {
+    return errorResponse(error);
+  }
+}

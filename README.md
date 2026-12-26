@@ -39,17 +39,29 @@ AI 演员资产平台：用户在平台上完成精美的 AI 虚拟明星演员�
 
 ## 代码与运行
 
-应用代码在本仓库内（无构建、静态托管）：
+应用代码在本仓库内（无构建、静态托管，ES modules）：
 
-- `web/` 前端：`index.html` / `styles.css` / `app.js`，数据在 `web/data/roster.json`（100 位明星，由 `docs/STAR_ROSTER_100.md` 提取）与 `web/data/reference.json`（参考资产库十二类条目）。
-- `functions/api/` Cloudflare Pages Functions：`health` / `models` / `chat` / `generate`，BYOK 转发——Key 只存用户浏览器、经请求头转发、服务端不存储；接口地址由用户自填并确认目的地。
-- 功能：360 造型台（半圆 5 帧 + 镜像补全、拖动旋转、热区、造型抽屉、登场控制台）、100 位明星名册、统一参考资产库十二类、星探台、品控部、通告大厅（示例通告明确标注）。未配置模型时明确提示去设置，不冒充 AI；未生成定妆照/参考图的条目明确标注待生成。
+- `web/` 前端：`index.html` 骨架，`css/` 分层样式（tokens/base/stage/components），
+  `js/main.js` 入口 + `js/modules/`（stage 造型台 / roster 名册 / library 参考资产库 /
+  drawer 造型抽屉 / panels 五区面板 / api BYOK 客户端 / state / utils）。
+  数据在 `web/data/roster.json`（100 位明星，由 `docs/STAR_ROSTER_100.md` 经
+  `scripts/build-roster.mjs` 生成）与 `web/data/reference.json`（参考资产库十二类 92 条）。
+- `functions/api/` Cloudflare Pages Functions：`health` / `models` / `chat` / `generate`，
+  BYOK 转发——Key 只存用户浏览器、经请求头转发、服务端不存储；接口地址由用户自填并确认目的地。
+  接口约定见 `functions/README.md`。
+- 工程化：`package.json` 脚本、`scripts/`（开发服务器/语法检查/数据校验）、
+  `tests/`（node:test）、`.github/workflows/ci.yml`。开发指南见 `docs/DEVELOPMENT.md`。
+- 功能：360 造型台（半圆 5 帧 + 镜像补全、拖动旋转、热区、造型抽屉、登场控制台）、
+  100 位明星名册、统一参考资产库十二类、星探台、品控部、通告大厅（示例通告明确标注）。
+  未配置模型时明确提示去设置，不冒充 AI；未生成定妆照/参考图的条目明确标注待生成。
 
-本地运行（静态预览，AI 接口需 Pages Functions 环境）：
+本地运行：
 
 ```bash
-python3 -m http.server 8788 --directory web
-# 打开 http://127.0.0.1:8788
+npm run dev        # 静态预览 http://127.0.0.1:8788（AI 接口需 Pages Functions 环境）
+npm run dev:pages  # wrangler pages dev，含 /api/* BYOK 转发
+npm test           # 单元测试
+npm run lint       # 语法检查 + 数据校验
 ```
 
 部署到 Cloudflare Pages（带 BYOK 转发）：
@@ -64,6 +76,7 @@ npx wrangler pages deploy web
 - [产品设计](docs/PRODUCT.md)
 - [工作台架构](docs/ARCHITECTURE.md)
 - [竞品盘点](docs/COMPETITORS.md)
+- [开发指南](docs/DEVELOPMENT.md)
 - [路线图](docs/ROADMAP.md)
 - [100 位明星名册](docs/STAR_ROSTER_100.md)
 - [UI 设计](docs/UI_DESIGN.md) · [造型台规格](docs/STYLING_STAGE.md) · [舞台规格](docs/STAGE_SPEC.md)

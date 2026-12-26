@@ -1,0 +1,13 @@
+/* 设计变量：三色纪律（影棚黑 / 暖纸白 / 哑光香槟金），见 docs/UI_DESIGN.md */
+:root {
+  --black: #0b0b0d;
+  --paper: #f5f2ec;
+  --gold: #c6a15b;
+  --gold-deep: #8a6d35;
+  --muted: #9a958c;
+  --ink: #1c1a16;
+  --line-dark: #35322a;
+  --line-light: #ddd5c6;
+  --font-sans: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: "Songti SC", "SimSun", serif;
+}

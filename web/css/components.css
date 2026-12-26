@@ -1,0 +1,93 @@
+/* 组件：造型抽屉、参考卡、明星卡、通告卡、分类 chips */
+.drawer {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: min(430px, 94vw);
+  background: rgba(16, 15, 18, .94);
+  border-left: 1px solid rgba(198, 161, 91, .4);
+  z-index: 6;
+  padding: 1.2rem;
+  transform: translateX(105%);
+  transition: transform .35s;
+  overflow: auto;
+}
+.drawer.open { transform: none; }
+.drawer-head { display: flex; justify-content: space-between; align-items: start; }
+.drawer-head button { background: none; border: 0; color: var(--paper); font-size: 1.4rem; }
+
+.drawer-tabs, .chips { display: flex; gap: .4rem; flex-wrap: wrap; margin: 1rem 0; }
+.drawer-tabs button, .chips button {
+  background: none;
+  border: 1px solid #4a463c;
+  color: inherit;
+  border-radius: 999px;
+  padding: .3rem .8rem;
+}
+.chips button { border-color: #c9c2b2; }
+.drawer-tabs button.on, .chips button.on {
+  background: var(--gold);
+  color: #171410;
+  border-color: var(--gold);
+}
+
+.drawer-grid, .ref-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: .8rem;
+}
+.ref-card {
+  border: 1px solid var(--line-light);
+  background: #fff;
+  padding: .9rem;
+  cursor: pointer;
+}
+.drawer .ref-card { background: #1b1a1e; border-color: var(--line-dark); color: var(--paper); }
+.ref-card b { display: block; margin: .4rem 0; }
+.ref-card small { color: var(--muted); }
+.ref-thumb {
+  height: 90px;
+  background: linear-gradient(160deg, #2c2a25, #141316);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+}
+
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+.artist-card {
+  background: #201f22;
+  color: var(--paper);
+  cursor: pointer;
+  border: 1px solid var(--line-dark);
+}
+.artist-card .cover {
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(170deg, #33302a, #121114);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+}
+.artist-card .cover span { font-family: var(--font-serif); font-size: 3.4rem; color: var(--gold); }
+.artist-card .cover small { color: var(--muted); letter-spacing: .2em; }
+.artist-card .body { padding: .9rem; }
+.artist-card h3 { margin: .1rem 0; font-family: var(--font-serif); font-size: 1.3rem; }
+.artist-card p { color: #c9c2b2; font-size: .82rem; line-height: 1.55; }
+
+.gig-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+.gig { background: #fff; border: 1px dashed #b7ad97; padding: 1.2rem; }
+.gig b { font-family: var(--font-serif); font-size: 1.2rem; }
