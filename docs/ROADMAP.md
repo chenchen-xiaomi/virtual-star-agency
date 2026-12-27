@@ -19,3 +19,5 @@
 - 布料动态试衣间（二期）。
 
 - 100位AI明星入资产库、统一参考资产库十二类、高级UI改版、造型台按概念图落地。
+
+- 已部署上线 Cloudflare Pages：https://virtual-star-agency.pages.dev （2026-12-27 实测首页与 /api/health 200）。

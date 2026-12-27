@@ -1,5 +1,7 @@
 # 虚拟明星经纪平台（Virtual Star Agency）
 
+在线体验：https://virtual-star-agency.pages.dev （BYOK：在设置中填你自己的模型接口地址与 API Key）
+
 AI 演员资产平台：用户在平台上完成精美的 AI 虚拟明星演员设计，资产不限于短剧表演，
 还可以用于广告、音乐、IP、直播带货、社交账号、游戏 NPC、时尚模特与品牌代言。
 
