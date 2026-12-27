@@ -1,0 +1,127 @@
+{
+ "id": 1,
+ "name": "沈雾岚（WULAN）",
+ "tagline": "她不讨好任何人，却让所有人安心听她安排——清冷疏离的轻熟御姐，天生是局面的掌控者。",
+ "tracks": [
+  "短剧",
+  "音乐",
+  "广告",
+  "直播带货"
+ ],
+ "role": "冷艳御姐女主",
+ "ageFeel": "26岁",
+ "dna": {
+  "faceShape": "窄长鹅蛋脸，面部折叠度高，颧骨微凸但线条干净，下颌收束利落，下巴微尖而不幼态，呈现明确的26岁轻熟年龄感。",
+  "features": "眉形平直微挑、眉骨清晰；狭长眼型，眼尾轻微上扬，深灰蓝瞳色，目光沉静带压迫感；鼻梁直挺、鼻尖精致；唇峰分明，低饱和冷豆沙唇色；冷白哑光肌，妆感克制高级。",
+  "signature": "左眼正下方一颗小而清晰的泪痣为第一识别锚点，任何造型、镜头与IP衍生中不得移位或消失；辅助锚点为左耳冷银细耳骨夹与雾霾蓝单品，形成一眼可辨的品牌符号。",
+  "palette": "主色雾霾蓝 #7A93A8 与冷银 #C3CCD6，辅助深海军蓝、冷白与炭黑；整体低饱和、冷调、带金属光泽，适配高级品牌与都市题材。",
+  "temperament": "清冷疏离、掌控感、克制性感、智性御姐、情绪稳定"
+ },
+ "voice": {
+  "timbre": "中低音冷感磁性声线，气息克制、咬字清晰，语速偏慢，句尾自然下沉；不撒娇、不亢奋，靠停顿与低音建立权威感。",
+  "singing": "以低音叙事和气声转实声见长，适合都市抒情、氛围R&B与影视OST；副歌不靠飙高音，而以情绪递进和冷感爆发制造记忆点。",
+  "languages": [
+   "普通话（母语级，短剧与直播主语言）",
+   "英语（品牌广告、歌曲与国际版物料）",
+   "日语（短句互动与翻唱片段）"
+  ]
+ },
+ "persona": {
+  "personality": "外表疏离、内里护短，决策快、话少但句句定调；对剧情人物是掌控局面的大女主，对粉丝是姐姐式管理而非讨好式陪伴，对品牌则呈现理性、可信与高级感。",
+  "catchphrase": "「别慌，听我的。」——短剧中安抚与反转、直播中控场与促单、广告中建立信任，均可复用。",
+  "boundaries": "始终明示AI虚拟艺人身份，不冒充或影射真人；不卖惨、不低俗擦边、不物化女性；不作虚假功效承诺，不煽动冲动消费，直播选品须经审核并如实说明适用人群与限制。"
+ },
+ "licenseStatus": "可授权",
+ "consistency": 78,
+ "portrait": "assets/portraits/star-1.webp",
+ "sheets": [
+  {
+   "kind": "turnaround",
+   "label": "三视图设定图",
+   "image": "assets/example/turnaround.webp"
+  },
+  {
+   "kind": "expressions",
+   "label": "表情组",
+   "image": "assets/example/expressions.webp"
+  },
+  {
+   "kind": "hairstyles",
+   "label": "发型组",
+   "image": "assets/example/hairstyles.webp"
+  },
+  {
+   "kind": "outfits",
+   "label": "服装组",
+   "image": "assets/example/outfits.webp"
+  },
+  {
+   "kind": "scene",
+   "label": "场景定妆照",
+   "image": "assets/example/scene.webp"
+  }
+ ],
+ "turntable": [
+  {
+   "lookKey": "look-example-1",
+   "frames": [
+    {
+     "angle": 0,
+     "label": "转台 0° 正面 · 定妆造型",
+     "image": "assets/turntable/look-example-1-0.webp"
+    },
+    {
+     "angle": 45,
+     "label": "转台 45° 侧前 · 定妆造型",
+     "image": "assets/turntable/look-example-1-45.webp"
+    },
+    {
+     "angle": 90,
+     "label": "转台 90° 侧面 · 定妆造型",
+     "image": "assets/turntable/look-example-1-90.webp"
+    },
+    {
+     "angle": 135,
+     "label": "转台 135° 侧背 · 定妆造型",
+     "image": "assets/turntable/look-example-1-135.webp"
+    },
+    {
+     "angle": 180,
+     "label": "转台 180° 背面 · 定妆造型",
+     "image": "assets/turntable/look-example-1-180.webp"
+    }
+   ]
+  },
+  {
+   "lookKey": "look-my4jcp7r",
+   "frames": [
+    {
+     "angle": 0,
+     "label": "转台 0° 正面 · 定妆造型",
+     "image": "assets/turntable/look-my4jcp7r-0.webp"
+    },
+    {
+     "angle": 45,
+     "label": "转台 45° 侧前 · 定妆造型",
+     "image": "assets/turntable/look-my4jcp7r-45.webp"
+    },
+    {
+     "angle": 90,
+     "label": "转台 90° 侧面 · 定妆造型",
+     "image": "assets/turntable/look-my4jcp7r-90.webp"
+    },
+    {
+     "angle": 135,
+     "label": "转台 135° 侧背 · 定妆造型",
+     "image": "assets/turntable/look-my4jcp7r-135.webp"
+    },
+    {
+     "angle": 180,
+     "label": "转台 180° 背面 · 定妆造型",
+     "image": "assets/turntable/look-my4jcp7r-180.webp"
+    }
+   ]
+  }
+ ],
+ "rights": "纯虚构·平台原创档案"
+}

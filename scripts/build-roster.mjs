@@ -29,6 +29,7 @@ export function parseRoster(markdown) {
       id: Number(row[1]),
       name, gender, age, track, temperament, mark, color, voice, persona, gigs,
       portrait: null,
+      portraitStatus: "待生成",
       consistency: null,
       rights: "纯虚构·平台原创档案",
     });
@@ -42,7 +43,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const json = `${JSON.stringify(stars, null, 1)}\n`;
   if (process.argv.includes("--check")) {
     const current = readFileSync(outPath, "utf8");
-    if (JSON.stringify(JSON.parse(current)) !== JSON.stringify(stars)) {
+    // portrait/portraitStatus 由资产迁移维护，文档一致性校验忽略这两字段
+    const strip = (list) => list.map(({ portrait, portraitStatus, ...rest }) => rest);
+    if (JSON.stringify(strip(JSON.parse(current))) !== JSON.stringify(strip(stars))) {
       console.error("roster.json 与 docs/STAR_ROSTER_100.md 不一致，请运行 npm run build:data");
       process.exit(1);
     }

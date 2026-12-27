@@ -1,0 +1,1464 @@
+[
+ {
+  "id": "pose-stand",
+  "category": "pose",
+  "name": "红毯站姿",
+  "tags": [
+   "站姿",
+   "红毯",
+   "全身"
+  ],
+  "desc": "重心落一侧、肩线打开的经典红毯站姿",
+  "tone": "#a97f35",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": "assets/reference/pose-stand.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-lookback",
+  "category": "pose",
+  "name": "回眸一瞥",
+  "tags": [
+   "回眸",
+   "特写",
+   "氛围"
+  ],
+  "desc": "身体背对镜头、侧脸回望，短剧海报常用",
+  "tone": "#6d5bd0",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": "assets/reference/pose-lookback.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-runway",
+  "category": "pose",
+  "name": "走秀步态",
+  "tags": [
+   "走秀",
+   "动态",
+   "全身"
+  ],
+  "desc": "T 台定点步态，裙摆与发丝带动态",
+  "tone": "#b23a3a",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-sit",
+  "category": "pose",
+  "name": "沙发坐姿",
+  "tags": [
+   "坐姿",
+   "访谈",
+   "优雅"
+  ],
+  "desc": "访谈式优雅坐姿，适合代言与直播预热图",
+  "tone": "#2e7d52",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": "assets/reference/pose-sit.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-lean",
+  "category": "pose",
+  "name": "倚墙沉思",
+  "tags": [
+   "站姿",
+   "情绪",
+   "电影感"
+  ],
+  "desc": "倚靠墙面、低头沉思的情绪镜头",
+  "tone": "#44546a",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": "assets/reference/pose-lean.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-dance",
+  "category": "pose",
+  "name": "舞台舞姿",
+  "tags": [
+   "动态",
+   "舞台",
+   "音乐"
+  ],
+  "desc": "唱跳舞台定格动作，适合音乐赛道",
+  "tone": "#c2185b",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": "assets/reference/pose-dance.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-hands",
+  "category": "pose",
+  "name": "托腮近景",
+  "tags": [
+   "特写",
+   "亲和",
+   "社交"
+  ],
+  "desc": "手托下巴的亲和近景，社交账号头像风",
+  "tone": "#e08a3c",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-crossarms",
+  "category": "pose",
+  "name": "抱臂气场",
+  "tags": [
+   "站姿",
+   "气场",
+   "职场"
+  ],
+  "desc": "抱臂直视镜头，BOSS 与代言人气场",
+  "tone": "#37474f",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-spin",
+  "category": "pose",
+  "name": "转身裙摆",
+  "tags": [
+   "动态",
+   "全身",
+   "浪漫"
+  ],
+  "desc": "转身瞬间裙摆扬起，甜宠与礼服场景",
+  "tone": "#8e6cc8",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-window",
+  "category": "pose",
+  "name": "窗边侧影",
+  "tags": [
+   "坐姿",
+   "氛围",
+   "文艺"
+  ],
+  "desc": "窗边逆光侧影，文艺感拉满",
+  "tone": "#7a8b6f",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-point",
+  "category": "pose",
+  "name": "指向镜头",
+  "tags": [
+   "互动",
+   "直播",
+   "带货"
+  ],
+  "desc": "指向镜头互动，直播带货封面姿势",
+  "tone": "#d35400",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "pose-bow",
+  "category": "pose",
+  "name": "谢幕鞠躬",
+  "tags": [
+   "舞台",
+   "礼仪",
+   "全身"
+  ],
+  "desc": "舞台谢幕的优雅鞠躬",
+  "tone": "#5d4037",
+  "safe": true,
+  "categoryLabel": "姿势",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-gown",
+  "category": "outfit",
+  "name": "雾蓝晚礼服",
+  "tags": [
+   "礼服",
+   "红毯",
+   "晚宴"
+  ],
+  "desc": "拖地鱼尾晚礼服，红毯与代言主视觉",
+  "tone": "#5b7fa6",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": "assets/reference/out-gown.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-suit",
+  "category": "outfit",
+  "name": "白色职场西装",
+  "tags": [
+   "职场",
+   "干练",
+   "代言"
+  ],
+  "desc": "剪裁利落的白色西装套装",
+  "tone": "#ece7df",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": "assets/reference/out-suit.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-hanfu",
+  "category": "outfit",
+  "name": "国风改良旗袍",
+  "tags": [
+   "国风",
+   "旗袍",
+   "年代"
+  ],
+  "desc": "改良旗袍配盘扣，东方韵味",
+  "tone": "#8c2f39",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": "assets/reference/out-hanfu.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-street",
+  "category": "outfit",
+  "name": "街头机能风",
+  "tags": [
+   "街头",
+   "潮流",
+   "社交"
+  ],
+  "desc": "oversize 外套+工装裤，潮流社交风",
+  "tone": "#263238",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-retro",
+  "category": "outfit",
+  "name": "九十年代港风",
+  "tags": [
+   "年代",
+   "复古",
+   "短剧"
+  ],
+  "desc": "垫肩西装+大波浪，年代剧标配",
+  "tone": "#a0522d",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-stage",
+  "category": "outfit",
+  "name": "唱跳舞台装",
+  "tags": [
+   "舞台",
+   "音乐",
+   "闪亮"
+  ],
+  "desc": "亮片短外套舞台装，演唱会造型",
+  "tone": "#c2185b",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-knit",
+  "category": "outfit",
+  "name": "温柔针织日常",
+  "tags": [
+   "日常",
+   "亲和",
+   "社交"
+  ],
+  "desc": "奶油色针织+长裙，日常亲和感",
+  "tone": "#d9c7a7",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-armor",
+  "category": "outfit",
+  "name": "古装侠女劲装",
+  "tags": [
+   "国风",
+   "古装",
+   "侠女"
+  ],
+  "desc": "束袖劲装+腰封，江湖侠女",
+  "tone": "#4a5d4e",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-uniform",
+  "category": "outfit",
+  "name": "学院制服风",
+  "tags": [
+   "青春",
+   "校园",
+   "甜宠"
+  ],
+  "desc": "西装外套+百褶裙的青春学院风",
+  "tone": "#3f51b5",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-leather",
+  "category": "outfit",
+  "name": "机车皮衣",
+  "tags": [
+   "街头",
+   "野性",
+   "反派"
+  ],
+  "desc": "黑色皮衣+长靴，野性不羁",
+  "tone": "#212121",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-bridal",
+  "category": "outfit",
+  "name": "轻婚纱",
+  "tags": [
+   "礼服",
+   "浪漫",
+   "甜宠"
+  ],
+  "desc": "轻盈纱裙，婚礼与甜宠名场面",
+  "tone": "#f3e5f5",
+  "safe": true,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "out-velvet",
+  "category": "outfit",
+  "name": "丝绒晚宴裙",
+  "tags": [
+   "礼服",
+   "晚宴",
+   "氛围"
+  ],
+  "desc": "深色丝绒修身晚宴裙（氛围款）",
+  "tone": "#4a148c",
+  "safe": false,
+  "categoryLabel": "服装",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-waves",
+  "category": "hairstyle",
+  "name": "大波浪长发",
+  "tags": [
+   "长发",
+   "御姐",
+   "红毯"
+  ],
+  "desc": "蓬松大波浪，御姐红毯标配",
+  "tone": "#5d4037",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": "assets/reference/hair-waves.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-straight",
+  "category": "hairstyle",
+  "name": "黑长直",
+  "tags": [
+   "长发",
+   "清冷",
+   "校园"
+  ],
+  "desc": "垂顺黑长直，清冷初恋感",
+  "tone": "#212121",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": "assets/reference/hair-straight.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-ponytail",
+  "category": "hairstyle",
+  "name": "高马尾",
+  "tags": [
+   "扎发",
+   "活力",
+   "舞台"
+  ],
+  "desc": "利落高马尾，活力舞台感",
+  "tone": "#6d4c41",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": "assets/reference/hair-ponytail.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-updo",
+  "category": "hairstyle",
+  "name": "盘发发髻",
+  "tags": [
+   "扎发",
+   "优雅",
+   "国风"
+  ],
+  "desc": "低盘发配发簪，国风优雅",
+  "tone": "#3e2723",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-bob",
+  "category": "hairstyle",
+  "name": "锁骨短发",
+  "tags": [
+   "短发",
+   "干练",
+   "职场"
+  ],
+  "desc": "锁骨长度内扣短发，干练时髦",
+  "tone": "#4e342e",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-bangs",
+  "category": "hairstyle",
+  "name": "空气刘海",
+  "tags": [
+   "刘海",
+   "甜美",
+   "青春"
+  ],
+  "desc": "空气刘海+长卷发，甜美减龄",
+  "tone": "#795548",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-braid",
+  "category": "hairstyle",
+  "name": "侧编发",
+  "tags": [
+   "编发",
+   "温柔",
+   "日常"
+  ],
+  "desc": "松散侧编发，温柔日常",
+  "tone": "#8d6e63",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-wet",
+  "category": "hairstyle",
+  "name": "湿发背头",
+  "tags": [
+   "造型",
+   "气场",
+   "时尚"
+  ],
+  "desc": "湿发全背，时尚大片气场",
+  "tone": "#263238",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-twin",
+  "category": "hairstyle",
+  "name": "双丸子头",
+  "tags": [
+   "扎发",
+   "可爱",
+   "国风"
+  ],
+  "desc": "双丸子头，国风少女感",
+  "tone": "#5d4037",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "hair-silver",
+  "category": "hairstyle",
+  "name": "银灰挑染",
+  "tags": [
+   "染发",
+   "个性",
+   "游戏"
+  ],
+  "desc": "银灰挑染长发，游戏NPC记忆点",
+  "tone": "#90a4ae",
+  "safe": true,
+  "categoryLabel": "发型",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "mood-studio",
+  "category": "mood",
+  "name": "影棚定妆光",
+  "tags": [
+   "影棚",
+   "定妆",
+   "干净"
+  ],
+  "desc": "干净影棚光，身份锚点标准氛围",
+  "tone": "#546e7a",
+  "safe": true,
+  "categoryLabel": "人像氛围",
+  "image": "assets/reference/mood-studio.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "mood-neon",
+  "category": "mood",
+  "name": "霓虹夜色",
+  "tags": [
+   "夜景",
+   "都市",
+   "氛围"
+  ],
+  "desc": "都市霓虹夜景，赛博氛围",
+  "tone": "#6d5bd0",
+  "safe": true,
+  "categoryLabel": "人像氛围",
+  "image": "assets/reference/mood-neon.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "mood-garden",
+  "category": "mood",
+  "name": "江南园林",
+  "tags": [
+   "国风",
+   "外景",
+   "文艺"
+  ],
+  "desc": "粉墙黛瓦的江南园林",
+  "tone": "#7a8b6f",
+  "safe": true,
+  "categoryLabel": "人像氛围",
+  "image": "assets/reference/mood-garden.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "mood-palace",
+  "category": "mood",
+  "name": "宫廷大殿",
+  "tags": [
+   "古装",
+   "宫廷",
+   "气场"
+  ],
+  "desc": "金碧辉煌的宫廷大殿",
+  "tone": "#a97f35",
+  "safe": true,
+  "categoryLabel": "人像氛围",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "mood-cafe",
+  "category": "mood",
+  "name": "街角咖啡馆",
+  "tags": [
+   "日常",
+   "社交",
+   "亲和"
+  ],
+  "desc": "阳光咖啡馆，探店日常氛围",
+  "tone": "#b08968",
+  "safe": true,
+  "categoryLabel": "人像氛围",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "mood-stage",
+  "category": "mood",
+  "name": "演唱会舞台",
+  "tags": [
+   "舞台",
+   "音乐",
+   "闪亮"
+  ],
+  "desc": "灯光束与干冰的演唱会舞台",
+  "tone": "#283593",
+  "safe": true,
+  "categoryLabel": "人像氛围",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "mood-snow",
+  "category": "mood",
+  "name": "雪夜街头",
+  "tags": [
+   "夜景",
+   "情绪",
+   "电影感"
+  ],
+  "desc": "飘雪的夜晚街道，情绪名场面",
+  "tone": "#78909c",
+  "safe": true,
+  "categoryLabel": "人像氛围",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "mood-beach",
+  "category": "mood",
+  "name": "海边落日",
+  "tags": [
+   "外景",
+   "浪漫",
+   "清新"
+  ],
+  "desc": "金色落日海滩",
+  "tone": "#e08a3c",
+  "safe": true,
+  "categoryLabel": "人像氛围",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "makeup-clear",
+  "category": "makeup",
+  "name": "清透裸妆",
+  "tags": [
+   "底妆",
+   "日常",
+   "清透"
+  ],
+  "desc": "水光底妆+裸色唇，社交账号与日常通告标配",
+  "tone": "#d9c7a7",
+  "safe": true,
+  "categoryLabel": "妆容",
+  "image": "assets/reference/makeup-clear.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "makeup-redcarpet",
+  "category": "makeup",
+  "name": "红毯浓妆",
+  "tags": [
+   "眼妆",
+   "红毯",
+   "晚宴"
+  ],
+  "desc": "深邃眼窝+正红唇，红毯与代言主视觉",
+  "tone": "#8c2f39",
+  "safe": true,
+  "categoryLabel": "妆容",
+  "image": "assets/reference/makeup-redcarpet.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "makeup-guzhuang",
+  "category": "makeup",
+  "name": "古装花钿妆",
+  "tags": [
+   "古装",
+   "眼妆",
+   "国风"
+  ],
+  "desc": "眉心花钿+桃花眼妆，古装仙侠专用",
+  "tone": "#b76e79",
+  "safe": true,
+  "categoryLabel": "妆容",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "makeup-era",
+  "category": "makeup",
+  "name": "年代复古妆",
+  "tags": [
+   "年代",
+   "唇妆",
+   "复古"
+  ],
+  "desc": "细眉+复古红唇，八九十年代年代感",
+  "tone": "#a0522d",
+  "safe": true,
+  "categoryLabel": "妆容",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "makeup-stage",
+  "category": "makeup",
+  "name": "舞台闪亮妆",
+  "tags": [
+   "舞台",
+   "眼妆",
+   "音乐"
+  ],
+  "desc": "亮片眼影+水光唇，唱跳舞台专用",
+  "tone": "#c2185b",
+  "safe": true,
+  "categoryLabel": "妆容",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "makeup-cold",
+  "category": "makeup",
+  "name": "清冷厌世妆",
+  "tags": [
+   "眼妆",
+   "清冷",
+   "时尚"
+  ],
+  "desc": "下垂眼线+裸棕唇，时尚大片高级感",
+  "tone": "#546e7a",
+  "safe": true,
+  "categoryLabel": "妆容",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "makeup-sweet",
+  "category": "makeup",
+  "name": "甜美腮红妆",
+  "tags": [
+   "腮红",
+   "甜美",
+   "直播"
+  ],
+  "desc": "团状腮红+果冻唇，直播与甜宠氛围",
+  "tone": "#e8a2b4",
+  "safe": true,
+  "categoryLabel": "妆容",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "makeup-villain",
+  "category": "makeup",
+  "name": "反派凌厉妆",
+  "tags": [
+   "眼妆",
+   "反派",
+   "短剧"
+  ],
+  "desc": "上挑眼线+深色唇，反派气场拉满",
+  "tone": "#4a148c",
+  "safe": true,
+  "categoryLabel": "妆容",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "acc-pearl-earring",
+  "category": "accessory",
+  "name": "珍珠耳钉",
+  "tags": [
+   "耳饰",
+   "优雅",
+   "代言"
+  ],
+  "desc": "经典珍珠耳钉，优雅百搭",
+  "tone": "#ece7df",
+  "safe": true,
+  "categoryLabel": "配饰",
+  "image": "assets/reference/acc-pearl-earring.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "acc-gold-hoop",
+  "category": "accessory",
+  "name": "金色大耳圈",
+  "tags": [
+   "耳饰",
+   "港风",
+   "明艳"
+  ],
+  "desc": "港风大金圈，明艳女主标配",
+  "tone": "#c6a15b",
+  "safe": true,
+  "categoryLabel": "配饰",
+  "image": "assets/reference/acc-gold-hoop.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "acc-moon-necklace",
+  "category": "accessory",
+  "name": "月亮吊坠项链",
+  "tags": [
+   "项链",
+   "珠宝",
+   "IP"
+  ],
+  "desc": "锁骨月亮吊坠，IP记忆点配饰",
+  "tone": "#90a4ae",
+  "safe": true,
+  "categoryLabel": "配饰",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "acc-silk-scarf",
+  "category": "accessory",
+  "name": "丝巾",
+  "tags": [
+   "配饰",
+   "法式",
+   "优雅"
+  ],
+  "desc": "法式丝巾系法，复古优雅",
+  "tone": "#8c2f39",
+  "safe": true,
+  "categoryLabel": "配饰",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "acc-tote-bag",
+  "category": "accessory",
+  "name": "通勤托特包",
+  "tags": [
+   "包",
+   "职场",
+   "日常"
+  ],
+  "desc": "大容量通勤托特，职场女主日常",
+  "tone": "#5d4037",
+  "safe": true,
+  "categoryLabel": "配饰",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "acc-heels",
+  "category": "accessory",
+  "name": "细跟高跟鞋",
+  "tags": [
+   "鞋",
+   "红毯",
+   "礼服"
+  ],
+  "desc": "十厘米细跟，红毯气场",
+  "tone": "#212121",
+  "safe": true,
+  "categoryLabel": "配饰",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "acc-glasses",
+  "category": "accessory",
+  "name": "金丝眼镜",
+  "tags": [
+   "眼镜",
+   "儒雅",
+   "职场"
+  ],
+  "desc": "金丝细框，儒雅教授与律师标配",
+  "tone": "#c6a15b",
+  "safe": true,
+  "categoryLabel": "配饰",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "acc-beret",
+  "category": "accessory",
+  "name": "贝雷帽",
+  "tags": [
+   "帽",
+   "法式",
+   "复古"
+  ],
+  "desc": "法式贝雷帽，文艺复古",
+  "tone": "#37474f",
+  "safe": true,
+  "categoryLabel": "配饰",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "nails-nude",
+  "category": "nails",
+  "name": "裸色法式甲",
+  "tags": [
+   "法式",
+   "日常",
+   "优雅"
+  ],
+  "desc": "裸粉底+白边法式，优雅百搭",
+  "tone": "#e8cfc8",
+  "safe": true,
+  "categoryLabel": "美甲",
+  "image": "assets/reference/nails-nude.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "nails-red",
+  "category": "nails",
+  "name": "正红甲",
+  "tags": [
+   "红色",
+   "红毯",
+   "明艳"
+  ],
+  "desc": "正红色甲油，红毯与反派气场",
+  "tone": "#b23a3a",
+  "safe": true,
+  "categoryLabel": "美甲",
+  "image": "assets/reference/nails-red.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "nails-cat-eye",
+  "category": "nails",
+  "name": "猫眼甲",
+  "tags": [
+   "猫眼",
+   "舞台",
+   "闪亮"
+  ],
+  "desc": "磁吸猫眼光泽，舞台与夜场",
+  "tone": "#6d5bd0",
+  "safe": true,
+  "categoryLabel": "美甲",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "nails-ink",
+  "category": "nails",
+  "name": "国风水墨甲",
+  "tags": [
+   "国风",
+   "水墨",
+   "古装"
+  ],
+  "desc": "水墨晕染+金箔，国风造型点睛",
+  "tone": "#44546a",
+  "safe": true,
+  "categoryLabel": "美甲",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "nails-candy",
+  "category": "nails",
+  "name": "糖果跳色甲",
+  "tags": [
+   "跳色",
+   "甜美",
+   "直播"
+  ],
+  "desc": "马卡龙跳色，直播与少女感",
+  "tone": "#e8a2b4",
+  "safe": true,
+  "categoryLabel": "美甲",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "nails-black-gold",
+  "category": "nails",
+  "name": "黑金甲",
+  "tags": [
+   "黑金",
+   "高级",
+   "时尚"
+  ],
+  "desc": "哑光黑+金线，时尚高级感",
+  "tone": "#212121",
+  "safe": true,
+  "categoryLabel": "美甲",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "sig-tear-mole",
+  "category": "signature",
+  "name": "泪痣",
+  "tags": [
+   "痣",
+   "女主",
+   "记忆点"
+  ],
+  "desc": "左眼下小泪痣，女主身份锚点经典款",
+  "tone": "#5d4037",
+  "safe": true,
+  "categoryLabel": "标志特征",
+  "image": "assets/reference/sig-tear-mole.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "sig-brow-scar",
+  "category": "signature",
+  "name": "眉尾浅疤",
+  "tags": [
+   "疤痕",
+   "男主",
+   "故事感"
+  ],
+  "desc": "右眉尾一道浅疤，霸总与侠客故事感",
+  "tone": "#6d4c41",
+  "safe": true,
+  "categoryLabel": "标志特征",
+  "image": "assets/reference/sig-brow-scar.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "sig-dimple",
+  "category": "signature",
+  "name": "单侧酒窝",
+  "tags": [
+   "酒窝",
+   "甜美",
+   "亲和"
+  ],
+  "desc": "右脸颊浅酒窝，甜宠亲和记忆点",
+  "tone": "#d9a05b",
+  "safe": true,
+  "categoryLabel": "标志特征",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "sig-silver-streak",
+  "category": "signature",
+  "name": "银灰挑染一缕",
+  "tags": [
+   "挑染",
+   "游戏",
+   "个性"
+  ],
+  "desc": "额前一缕银灰挑染，游戏NPC记忆点",
+  "tone": "#90a4ae",
+  "safe": true,
+  "categoryLabel": "标志特征",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "sig-collarbone-mole",
+  "category": "signature",
+  "name": "锁骨痣",
+  "tags": [
+   "痣",
+   "优雅",
+   "代言"
+  ],
+  "desc": "锁骨一颗小痣，优雅代言人标志",
+  "tone": "#8d6e63",
+  "safe": true,
+  "categoryLabel": "标志特征",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "sig-fang",
+  "category": "signature",
+  "name": "小虎牙",
+  "tags": [
+   "虎牙",
+   "少年感",
+   "甜宠"
+  ],
+  "desc": "左侧小虎牙，阳光少年感标志",
+  "tone": "#e0c9a6",
+  "safe": true,
+  "categoryLabel": "标志特征",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "scene-studio",
+  "category": "scene",
+  "name": "影棚定妆间",
+  "tags": [
+   "影棚",
+   "定妆",
+   "干净"
+  ],
+  "desc": "深灰无缝影棚+聚光灯，身份锚点标准场景",
+  "tone": "#37474f",
+  "safe": true,
+  "categoryLabel": "场景",
+  "image": "assets/reference/scene-studio.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "scene-redcarpet",
+  "category": "scene",
+  "name": "红毯现场",
+  "tags": [
+   "红毯",
+   "晚宴",
+   "闪光灯"
+  ],
+  "desc": "红毯+背景板+闪光灯，代言与颁奖场景",
+  "tone": "#8c2f39",
+  "safe": true,
+  "categoryLabel": "场景",
+  "image": "assets/reference/scene-redcarpet.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "scene-courtyard",
+  "category": "scene",
+  "name": "古装宅院",
+  "tags": [
+   "古装",
+   "宅院",
+   "国风"
+  ],
+  "desc": "粉墙黛瓦庭院，古装短剧主场景",
+  "tone": "#7a8b6f",
+  "safe": true,
+  "categoryLabel": "场景",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "scene-city-night",
+  "category": "scene",
+  "name": "都市夜景天台",
+  "tags": [
+   "都市",
+   "夜景",
+   "氛围"
+  ],
+  "desc": "天台俯瞰城市灯火，情绪名场面",
+  "tone": "#263238",
+  "safe": true,
+  "categoryLabel": "场景",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "scene-liveroom",
+  "category": "scene",
+  "name": "直播间",
+  "tags": [
+   "直播",
+   "带货",
+   "明亮"
+  ],
+  "desc": "环形灯+货架的专业直播间",
+  "tone": "#e08a3c",
+  "safe": true,
+  "categoryLabel": "场景",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "scene-stage",
+  "category": "scene",
+  "name": "演唱会舞台",
+  "tags": [
+   "舞台",
+   "音乐",
+   "灯光"
+  ],
+  "desc": "灯光束+干冰的演唱会舞台",
+  "tone": "#283593",
+  "safe": true,
+  "categoryLabel": "场景",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "scene-cafe",
+  "category": "scene",
+  "name": "街角咖啡馆",
+  "tags": [
+   "日常",
+   "社交",
+   "亲和"
+  ],
+  "desc": "阳光洒进的街角咖啡馆，探店日常",
+  "tone": "#b08968",
+  "safe": true,
+  "categoryLabel": "场景",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "scene-office",
+  "category": "scene",
+  "name": "总裁办公室",
+  "tags": [
+   "职场",
+   "霸总",
+   "落地窗"
+  ],
+  "desc": "落地窗+大班台，霸总短剧标配",
+  "tone": "#44546a",
+  "safe": true,
+  "categoryLabel": "场景",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "prop-folding-fan",
+  "category": "prop",
+  "name": "折扇",
+  "tags": [
+   "手持",
+   "古装",
+   "国风"
+  ],
+  "desc": "水墨折扇，公子与侠客手持道具",
+  "tone": "#8d6e63",
+  "safe": true,
+  "categoryLabel": "道具",
+  "image": "assets/reference/prop-folding-fan.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "prop-guitar",
+  "category": "prop",
+  "name": "原木吉他",
+  "tags": [
+   "乐器",
+   "音乐",
+   "民谣"
+  ],
+  "desc": "原木色民谣吉他，歌手标配",
+  "tone": "#a0522d",
+  "safe": true,
+  "categoryLabel": "道具",
+  "image": "assets/reference/prop-guitar.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "prop-sports-car",
+  "category": "prop",
+  "name": "跑车",
+  "tags": [
+   "车辆",
+   "霸总",
+   "广告"
+  ],
+  "desc": "黑色跑车，霸总与汽车广告道具",
+  "tone": "#212121",
+  "safe": true,
+  "categoryLabel": "道具",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "prop-sofa",
+  "category": "prop",
+  "name": "设计师沙发",
+  "tags": [
+   "家具",
+   "访谈",
+   "优雅"
+  ],
+  "desc": "弧形设计师沙发，访谈与代言场景",
+  "tone": "#d9c7a7",
+  "safe": true,
+  "categoryLabel": "道具",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "prop-microphone",
+  "category": "prop",
+  "name": "复古麦克风",
+  "tags": [
+   "乐器",
+   "舞台",
+   "复古"
+  ],
+  "desc": "金色复古麦克风，歌手舞台道具",
+  "tone": "#c6a15b",
+  "safe": true,
+  "categoryLabel": "道具",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "prop-sword",
+  "category": "prop",
+  "name": "长剑",
+  "tags": [
+   "手持",
+   "古装",
+   "侠客"
+  ],
+  "desc": "无鞘长剑，侠客与女将军道具",
+  "tone": "#546e7a",
+  "safe": true,
+  "categoryLabel": "道具",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "prop-coffee",
+  "category": "prop",
+  "name": "咖啡杯",
+  "tags": [
+   "手持",
+   "日常",
+   "社交"
+  ],
+  "desc": "拿铁拉花咖啡杯，日常社交道具",
+  "tone": "#b08968",
+  "safe": true,
+  "categoryLabel": "道具",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ },
+ {
+  "id": "prop-ring-light",
+  "category": "prop",
+  "name": "环形补光灯",
+  "tags": [
+   "直播",
+   "设备",
+   "带货"
+  ],
+  "desc": "直播环形灯，主播场景道具",
+  "tone": "#ece7df",
+  "safe": true,
+  "categoryLabel": "道具",
+  "image": null,
+  "status": "待生成参考图",
+  "rights": "平台原创条目·生成后可商用"
+ }
+]

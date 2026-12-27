@@ -6,9 +6,10 @@
   "tags": [
    "角色卡"
   ],
-  "image": null,
-  "status": "待生成参考图",
-  "rights": "平台原创条目·生成后可商用"
+  "image": "assets/cards/office-ceo-f.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用",
+  "spaceItemId": "office-ceo-f"
  },
  {
   "id": "角色卡-2",
@@ -182,9 +183,10 @@
   "tags": [
    "服装"
   ],
-  "image": null,
-  "status": "待生成参考图",
-  "rights": "平台原创条目·生成后可商用"
+  "image": "assets/reference/out-gown.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用",
+  "spaceItemId": "out-gown"
  },
  {
   "id": "服装-2",
@@ -193,9 +195,10 @@
   "tags": [
    "服装"
   ],
-  "image": null,
-  "status": "待生成参考图",
-  "rights": "平台原创条目·生成后可商用"
+  "image": "assets/reference/out-hanfu.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用",
+  "spaceItemId": "out-hanfu"
  },
  {
   "id": "服装-3",
@@ -292,9 +295,10 @@
   "tags": [
    "发型"
   ],
-  "image": null,
-  "status": "待生成参考图",
-  "rights": "平台原创条目·生成后可商用"
+  "image": "assets/reference/hair-ponytail.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用",
+  "spaceItemId": "hair-ponytail"
  },
  {
   "id": "发型-4",
@@ -358,9 +362,10 @@
   "tags": [
    "人像氛围"
   ],
-  "image": null,
-  "status": "待生成参考图",
-  "rights": "平台原创条目·生成后可商用"
+  "image": "assets/reference/mood-neon.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用",
+  "spaceItemId": "mood-neon"
  },
  {
   "id": "人像氛围-2",
@@ -732,9 +737,10 @@
   "tags": [
    "标志特征"
   ],
-  "image": null,
-  "status": "待生成参考图",
-  "rights": "平台原创条目·生成后可商用"
+  "image": "assets/reference/sig-tear-mole.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用",
+  "spaceItemId": "sig-tear-mole"
  },
  {
   "id": "标志特征-6",
@@ -842,9 +848,10 @@
   "tags": [
    "道具"
   ],
-  "image": null,
-  "status": "待生成参考图",
-  "rights": "平台原创条目·生成后可商用"
+  "image": "assets/reference/prop-folding-fan.webp",
+  "status": "已生成参考图",
+  "rights": "平台原创条目·生成后可商用",
+  "spaceItemId": "prop-folding-fan"
  },
  {
   "id": "道具-2",

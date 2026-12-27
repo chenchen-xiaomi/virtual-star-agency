@@ -22,5 +22,6 @@ test("参考资产库 92 条、十二类齐全", () => {
 
 test("roster.json 与名册文档解析结果一致", () => {
   const markdown = readFileSync(new URL("../docs/STAR_ROSTER_100.md", import.meta.url), "utf8");
-  assert.deepEqual(parseRoster(markdown), roster);
+  const strip = (list) => list.map(({ portrait, portraitStatus, ...rest }) => rest);
+  assert.deepEqual(strip(parseRoster(markdown)), strip(roster));
 });

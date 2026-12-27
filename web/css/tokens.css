@@ -1,13 +1,35 @@
-/* 设计变量：三色纪律（影棚黑 / 暖纸白 / 哑光香槟金），见 docs/UI_DESIGN.md */
+/* 设计变量：三色纪律（影棚黑 / 暖纸白 / 哑光香槟金，金色面积 <3%），见 docs/UI_DESIGN.md、docs/STYLING_STAGE.md */
 :root {
-  --black: #0b0b0d;
-  --paper: #f5f2ec;
-  --gold: #c6a15b;
-  --gold-deep: #8a6d35;
-  --muted: #9a958c;
-  --ink: #1c1a16;
-  --line-dark: #35322a;
-  --line-light: #ddd5c6;
-  --font-sans: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  --font-serif: "Songti SC", "SimSun", serif;
+  /* 三色纪律：全站只允许这三组颜色，明星主色只出现在其卡片/舞台局部 */
+  --black: #0b0b0d;          /* 影棚黑：舞台底、深色区 */
+  --stage-2: #141417;        /* 幕布灰一档：深色卡片/浮层 */
+  --stage-3: #1c1c20;        /* 幕布灰二档：深色内层 */
+  --paper: #f5f2ec;          /* 暖纸白：浅色区底、深色区文字 */
+  --paper-2: #fbf8f1;        /* 纸面高光档：浅色卡片 */
+  --gold: #c6a15b;           /* 哑光香槟金：唯一强调色，只做信号 */
+  --gold-deep: #8a6d35;      /* 纸白底上的金（保证对比度） */
+  --gold-soft: rgba(198, 161, 91, .45);
+  --gold-faint: rgba(198, 161, 91, .16);
+  --mist: #8e8e93;           /* 雾灰：次级文字、刻度、分隔 */
+  --muted: #a49d90;          /* 深色区次级文字（暖雾灰） */
+  --ink: #1c1a16;            /* 纸白区主文字 */
+  --ink-2: #6f6a5e;          /* 纸白区次级文字 */
+  --line-dark: rgba(245, 242, 236, .12);
+  --line-light: rgba(28, 26, 22, .14);
+  --carpet: #4a1420;         /* 红毯深酒红（舞台仪式层，非 UI 色） */
+  --carpet-deep: #2b0b12;
+
+  /* 字体：衬线定气质（艺名大字），无衬线保效率，英文眉题宽字距 */
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-num: "SF Mono", ui-monospace, "PingFang SC", monospace;
+
+  /* 圆角纪律：图片/卡片近直角 2–4px，玻璃面板 16px，主行动按钮胶囊 */
+  --radius-card: 3px;
+  --radius-glass: 16px;
+
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --topbar-h: 64px;
+  --bottomnav-h: 60px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
 }

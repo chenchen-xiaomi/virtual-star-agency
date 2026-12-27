@@ -20,6 +20,21 @@ export function buildRequest(config, path, body) {
   };
 }
 
+/**
+ * 图片生成请求体构造（纯函数）。默认 response_format=b64_json，
+ * 以便前端把图片落盘到 IndexedDB 持久化（url 多为临时链接会过期）。
+ * 注意：gpt-image 系列不接受 response_format 字段，如上游因此报错，
+ * 调用方可显式传 responseFormat: null 关闭该字段（该系列恒返回 b64_json）。
+ */
+export function buildImageBody(config, { prompt, size, n, quality, responseFormat = "b64_json" } = {}) {
+  const body = { model: config?.imageModel || "", prompt };
+  if (size !== undefined) body.size = size;
+  if (n !== undefined) body.n = n;
+  if (quality !== undefined) body.quality = quality;
+  if (responseFormat) body.response_format = responseFormat;
+  return body;
+}
+
 export function scoutMessages(track, brief) {
   return [
     {
@@ -40,7 +55,12 @@ export function createApiClient({ getConfig, fetchImpl = globalThis.fetch }) {
     const { url, init } = buildRequest(getConfig(), path, body);
     const response = await fetchImpl(url, init);
     const data = await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error(data.error || `HTTP ${response.status}`);
+    if (!response.ok) {
+      const error = new Error(data.error || `HTTP ${response.status}`);
+      error.status = response.status;
+      error.code = data.code || "http_error";
+      throw error;
+    }
     return data;
   }
   return {
@@ -48,5 +68,7 @@ export function createApiClient({ getConfig, fetchImpl = globalThis.fetch }) {
     models: () => api("/api/models"),
     chat: (messages) => api("/api/chat", { model: getConfig().model, messages }),
     generate: (prompt) => api("/api/generate", { model: getConfig().model, prompt }),
+    // POST /api/image -> { images: [{ url?, b64_json?, revised_prompt? }], model }
+    image: (options) => api("/api/image", buildImageBody(getConfig(), options)),
   };
 }

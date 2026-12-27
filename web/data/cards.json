@@ -1,0 +1,482 @@
+[
+ {
+  "id": "office-ceo-f",
+  "title": "雾灰西装女总裁",
+  "category": "都市职场",
+  "gender": "女性",
+  "ageFeel": "30岁",
+  "temperament": [
+   "沉稳大气",
+   "清冷疏离"
+  ],
+  "outfitTags": [
+   "雾灰西装",
+   "丝质衬衫",
+   "细跟鞋"
+  ],
+  "palette": "雾灰、冷白、炭黑、银、深海军蓝",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/office-ceo-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "gala-mistblue-f",
+  "title": "雾蓝鱼尾晚礼服",
+  "category": "礼服派对",
+  "gender": "女性",
+  "ageFeel": "26岁",
+  "temperament": [
+   "清冷疏离",
+   "沉稳大气"
+  ],
+  "outfitTags": [
+   "雾蓝鱼尾裙",
+   "银色耳骨链",
+   "细跟凉鞋"
+  ],
+  "palette": "雾霾蓝、冷银、冰白、深蓝、珍珠白",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/gala-mistblue-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "guofeng-qipao-f",
+  "title": "黛青改良旗袍",
+  "category": "国风雅韵",
+  "gender": "女性",
+  "ageFeel": "27岁",
+  "temperament": [
+   "沉稳大气",
+   "神秘莫测"
+  ],
+  "outfitTags": [
+   "黛青旗袍",
+   "盘扣",
+   "珍珠耳钉"
+  ],
+  "palette": "黛青、月白、银、墨黑、朱砂",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/guofeng-qipao-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "street-tech-f",
+  "title": "机能工装酷女孩",
+  "category": "街头潮酷",
+  "gender": "女性",
+  "ageFeel": "23岁",
+  "temperament": [
+   "野性不羁",
+   "明艳张扬"
+  ],
+  "outfitTags": [
+   "机能外套",
+   "工装裤",
+   "厚底靴"
+  ],
+  "palette": "黑、军绿、橙、灰、白",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/street-tech-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "french-beret-f",
+  "title": "贝雷帽法式女郎",
+  "category": "法式复古",
+  "gender": "女性",
+  "ageFeel": "26岁",
+  "temperament": [
+   "温润儒雅",
+   "亲和治愈"
+  ],
+  "outfitTags": [
+   "贝雷帽",
+   "条纹衫",
+   "及膝裙"
+  ],
+  "palette": "奶油、藏青、酒红、驼色、黑",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/french-beret-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "daily-knit-f",
+  "title": "奶油针织日常",
+  "category": "日韩日常",
+  "gender": "女性",
+  "ageFeel": "24岁",
+  "temperament": [
+   "亲和治愈",
+   "甜美灵动"
+  ],
+  "outfitTags": [
+   "奶油针织",
+   "百褶裙",
+   "帆布鞋"
+  ],
+  "palette": "奶油、浅粉、燕麦、白、浅蓝",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/daily-knit-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "campus-blazer-f",
+  "title": "西装百褶学院风",
+  "category": "学院青春",
+  "gender": "女性",
+  "ageFeel": "20岁",
+  "temperament": [
+   "甜美灵动",
+   "亲和治愈"
+  ],
+  "outfitTags": [
+   "学院西装",
+   "百褶裙",
+   "乐福鞋"
+  ],
+  "palette": "藏青、白、酒红、灰、金",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/campus-blazer-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "sport-tennis-f",
+  "title": "网球裙运动女孩",
+  "category": "运动休闲",
+  "gender": "女性",
+  "ageFeel": "24岁",
+  "temperament": [
+   "明艳张扬",
+   "亲和治愈"
+  ],
+  "outfitTags": [
+   "网球裙",
+   "Polo衫",
+   "运动鞋"
+  ],
+  "palette": "白、草绿、浅蓝、粉、灰",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/sport-tennis-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "office-lawyer-m",
+  "title": "深蓝西装男律师",
+  "category": "都市职场",
+  "gender": "男性",
+  "ageFeel": "32岁",
+  "temperament": [
+   "温润儒雅",
+   "沉稳大气"
+  ],
+  "outfitTags": [
+   "深蓝西装",
+   "条纹领带",
+   "牛津鞋"
+  ],
+  "palette": "深海军蓝、白、棕、灰、金",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/office-lawyer-m.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "gala-burgundy-f",
+  "title": "酒红丝绒晚宴裙",
+  "category": "礼服派对",
+  "gender": "女性",
+  "ageFeel": "28岁",
+  "temperament": [
+   "明艳张扬",
+   "神秘莫测"
+  ],
+  "outfitTags": [
+   "酒红丝绒裙",
+   "金色耳坠",
+   "手包"
+  ],
+  "palette": "酒红、金、黑、香槟、深棕",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/gala-burgundy-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "guofeng-sword-f",
+  "title": "月白侠女劲装",
+  "category": "国风雅韵",
+  "gender": "女性",
+  "ageFeel": "24岁",
+  "temperament": [
+   "野性不羁",
+   "清冷疏离"
+  ],
+  "outfitTags": [
+   "月白劲装",
+   "腰封",
+   "长靴"
+  ],
+  "palette": "月白、青灰、墨黑、银、竹青",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/guofeng-sword-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "street-hoodie-m",
+  "title": "灰卫衣滑板少年",
+  "category": "街头潮酷",
+  "gender": "男性",
+  "ageFeel": "21岁",
+  "temperament": [
+   "甜美灵动",
+   "野性不羁"
+  ],
+  "outfitTags": [
+   "灰卫衣",
+   "牛仔裤",
+   "滑板鞋"
+  ],
+  "palette": "灰、白、牛仔蓝、红、黑",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/street-hoodie-m.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "french-trench-f",
+  "title": "驼色风衣小姐",
+  "category": "法式复古",
+  "gender": "女性",
+  "ageFeel": "29岁",
+  "temperament": [
+   "清冷疏离",
+   "沉稳大气"
+  ],
+  "outfitTags": [
+   "驼色风衣",
+   "丝巾",
+   "尖头鞋"
+  ],
+  "palette": "驼色、奶油、黑、酒红、金",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/french-trench-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "daily-denim-m",
+  "title": "白T牛仔邻家男孩",
+  "category": "日韩日常",
+  "gender": "男性",
+  "ageFeel": "23岁",
+  "temperament": [
+   "亲和治愈",
+   "甜美灵动"
+  ],
+  "outfitTags": [
+   "白T恤",
+   "直筒牛仔",
+   "小白鞋"
+  ],
+  "palette": "白、牛仔蓝、灰、米色、黑",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/daily-denim-m.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "campus-sweater-m",
+  "title": "针织背心学长",
+  "category": "学院青春",
+  "gender": "男性",
+  "ageFeel": "21岁",
+  "temperament": [
+   "温润儒雅",
+   "亲和治愈"
+  ],
+  "outfitTags": [
+   "针织背心",
+   "白衬衫",
+   "西裤"
+  ],
+  "palette": "米色、白、藏青、灰、棕",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/campus-sweater-m.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "sport-run-m",
+  "title": "晨跑速干套装",
+  "category": "运动休闲",
+  "gender": "男性",
+  "ageFeel": "27岁",
+  "temperament": [
+   "沉稳大气",
+   "野性不羁"
+  ],
+  "outfitTags": [
+   "速干T恤",
+   "运动短裤",
+   "跑鞋"
+  ],
+  "palette": "黑、荧光绿、灰、白、蓝",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/sport-run-m.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "office-creative-f",
+  "title": "奶油针织创意总监",
+  "category": "都市职场",
+  "gender": "女性",
+  "ageFeel": "28岁",
+  "temperament": [
+   "亲和治愈",
+   "明艳张扬"
+  ],
+  "outfitTags": [
+   "奶油针织",
+   "阔腿裤",
+   "乐福鞋"
+  ],
+  "palette": "奶油白、燕麦、焦糖、橄榄、黑",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/office-creative-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "gala-tux-m",
+  "title": "黑丝绒礼服男士",
+  "category": "礼服派对",
+  "gender": "男性",
+  "ageFeel": "30岁",
+  "temperament": [
+   "沉稳大气",
+   "温润儒雅"
+  ],
+  "outfitTags": [
+   "黑丝绒西装",
+   "领结",
+   "漆皮鞋"
+  ],
+  "palette": "黑、香槟金、白、深灰、酒红",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/gala-tux-m.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "guofeng-scholar-m",
+  "title": "竹青长衫公子",
+  "category": "国风雅韵",
+  "gender": "男性",
+  "ageFeel": "26岁",
+  "temperament": [
+   "温润儒雅",
+   "沉稳大气"
+  ],
+  "outfitTags": [
+   "竹青长衫",
+   "折扇",
+   "布鞋"
+  ],
+  "palette": "竹青、米白、墨黑、檀棕、玉色",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/guofeng-scholar-m.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "street-leather-f",
+  "title": "机车皮衣女王",
+  "category": "街头潮酷",
+  "gender": "女性",
+  "ageFeel": "27岁",
+  "temperament": [
+   "野性不羁",
+   "清冷疏离"
+  ],
+  "outfitTags": [
+   "皮衣",
+   "紧身裤",
+   "长靴"
+  ],
+  "palette": "黑、深红、银、炭灰、白",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/street-leather-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "french-vintage-m",
+  "title": "复古格纹绅士",
+  "category": "法式复古",
+  "gender": "男性",
+  "ageFeel": "31岁",
+  "temperament": [
+   "温润儒雅",
+   "神秘莫测"
+  ],
+  "outfitTags": [
+   "格纹西装",
+   "高领毛衣",
+   "皮鞋"
+  ],
+  "palette": "棕、米色、墨绿、酒红、黑",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/french-vintage-m.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "daily-coat-f",
+  "title": "燕麦大衣通勤",
+  "category": "日韩日常",
+  "gender": "女性",
+  "ageFeel": "27岁",
+  "temperament": [
+   "温润儒雅",
+   "沉稳大气"
+  ],
+  "outfitTags": [
+   "燕麦大衣",
+   "针织裙",
+   "短靴"
+  ],
+  "palette": "燕麦、奶油、焦糖、灰、黑",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/daily-coat-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "campus-sport-f",
+  "title": "棒球服元气少女",
+  "category": "学院青春",
+  "gender": "女性",
+  "ageFeel": "20岁",
+  "temperament": [
+   "明艳张扬",
+   "甜美灵动"
+  ],
+  "outfitTags": [
+   "棒球服",
+   "短裙",
+   "运动鞋"
+  ],
+  "palette": "红、白、牛仔蓝、黑、粉",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/campus-sport-f.webp",
+  "status": "已生成"
+ },
+ {
+  "id": "sport-yoga-f",
+  "title": "瑜伽服疗愈系",
+  "category": "运动休闲",
+  "gender": "女性",
+  "ageFeel": "28岁",
+  "temperament": [
+   "亲和治愈",
+   "沉稳大气"
+  ],
+  "outfitTags": [
+   "瑜伽套装",
+   "发带",
+   "瑜伽垫"
+  ],
+  "palette": "雾紫、奶油、灰、浅粉、白",
+  "rights": "平台原创 · 可商用",
+  "image": "assets/cards/sport-yoga-f.webp",
+  "status": "已生成"
+ }
+]
