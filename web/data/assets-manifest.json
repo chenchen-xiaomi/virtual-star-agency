@@ -1,10 +1,10 @@
 {
  "source": "Muse Space xu-ni-ming-xing-jing-ji-ping-tai (local app.db + blobs, read-only)",
- "exportedAt": "2026-12-27",
+ "exportedAt": "2026-12-29",
  "compression": "WebP quality 82, max dimension 1600px (source up to 2048px)",
  "counts": {
-  "portraitsTotal": 25,
-  "rosterPortraits": 24,
+  "portraitsTotal": 49,
+  "rosterPortraits": 48,
   "rosterTotal": 100,
   "examplePortrait": 1,
   "referenceImages": 26,
@@ -12,8 +12,8 @@
   "characterCards": 24,
   "turntableFrames": 10,
   "exampleSheets": 5,
-  "filesTotal": 90,
-  "bytesTotal": 7007588,
+  "filesTotal": 114,
+  "bytesTotal": 8890998,
   "sourceBytesTotal": 26112554
  },
  "failures": [],
@@ -1367,6 +1367,222 @@
    "width": 900,
    "height": 1600,
    "bytes": 27810
+  },
+  {
+   "path": "assets/portraits/star-4.webp",
+   "kind": "portrait",
+   "label": "陆昭宁",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 101618
+  },
+  {
+   "path": "assets/portraits/star-5.webp",
+   "kind": "portrait",
+   "label": "苏蔓青",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 121588
+  },
+  {
+   "path": "assets/portraits/star-6.webp",
+   "kind": "portrait",
+   "label": "江雪眠",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 79398
+  },
+  {
+   "path": "assets/portraits/star-7.webp",
+   "kind": "portrait",
+   "label": "唐绾绾",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 146896
+  },
+  {
+   "path": "assets/portraits/star-8.webp",
+   "kind": "portrait",
+   "label": "叶惊鸿",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 86296
+  },
+  {
+   "path": "assets/portraits/star-9.webp",
+   "kind": "portrait",
+   "label": "温以沫",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 141244
+  },
+  {
+   "path": "assets/portraits/star-10.webp",
+   "kind": "portrait",
+   "label": "程雾遥",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 71856
+  },
+  {
+   "path": "assets/portraits/star-11.webp",
+   "kind": "portrait",
+   "label": "白栖梧",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 71884
+  },
+  {
+   "path": "assets/portraits/star-12.webp",
+   "kind": "portrait",
+   "label": "宋清晏",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 112302
+  },
+  {
+   "path": "assets/portraits/star-13.webp",
+   "kind": "portrait",
+   "label": "许南栀",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 125710
+  },
+  {
+   "path": "assets/portraits/star-16.webp",
+   "kind": "portrait",
+   "label": "沈砚之",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 68466
+  },
+  {
+   "path": "assets/portraits/star-17.webp",
+   "kind": "portrait",
+   "label": "江野驰",
+   "source": "Muse image generation 2026-12-28 (platform original, fictional)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 94982
+  },
+  {
+   "path": "assets/portraits/star-18.webp",
+   "kind": "portrait",
+   "label": "温景行",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 39946
+  },
+  {
+   "path": "assets/portraits/star-19.webp",
+   "kind": "portrait",
+   "label": "傅云深",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 39964
+  },
+  {
+   "path": "assets/portraits/star-20.webp",
+   "kind": "portrait",
+   "label": "林澈川",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 37548
+  },
+  {
+   "path": "assets/portraits/star-21.webp",
+   "kind": "portrait",
+   "label": "贺兰舟",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 47484
+  },
+  {
+   "path": "assets/portraits/star-22.webp",
+   "kind": "portrait",
+   "label": "苏沐阳",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 58006
+  },
+  {
+   "path": "assets/portraits/star-23.webp",
+   "kind": "portrait",
+   "label": "秦望舒",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 63730
+  },
+  {
+   "path": "assets/portraits/star-24.webp",
+   "kind": "portrait",
+   "label": "谢临风",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 93260
+  },
+  {
+   "path": "assets/portraits/star-25.webp",
+   "kind": "portrait",
+   "label": "周既白",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 39526
+  },
+  {
+   "path": "assets/portraits/star-28.webp",
+   "kind": "portrait",
+   "label": "洛菲菲",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 68722
+  },
+  {
+   "path": "assets/portraits/star-29.webp",
+   "kind": "portrait",
+   "label": "霍沉渊",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 42152
+  },
+  {
+   "path": "assets/portraits/star-30.webp",
+   "kind": "portrait",
+   "label": "白芷若",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 78006
+  },
+  {
+   "path": "assets/portraits/star-31.webp",
+   "kind": "portrait",
+   "label": "司徒焰",
+   "source": "generated 2026-12-29 (proactivity batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 52826
   }
  ]
 }
