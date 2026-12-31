@@ -1,0 +1,267 @@
+/* 旗舰舞台氛围层 + 明星护照（概念图 v2 落地，2026-12-31 用户批准）。
+   只新增类名，不覆盖现有类；颜色只用 tokens.css 三色纪律变量。
+   氛围层一律 pointer-events:none，不挡拖拽与热区。 */
+
+/* ---------- 巨字艺名：建筑式背景字，描边半透明，人物与信息层之下 ---------- */
+.giant-name {
+  position: absolute;
+  z-index: 1;
+  left: var(--axis, 60%);
+  top: 42%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(7rem, 21vw, 19rem);
+  line-height: 1;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(198, 161, 91, .20);
+  text-shadow: 0 0 90px rgba(198, 161, 91, .10);
+  opacity: .55;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ---------- 悬浮金环底座：三层同心环，虚线段沿椭圆轨道慢速流转 + 呼吸 ---------- */
+.levitation-rings {
+  position: absolute;
+  z-index: 1;
+  left: var(--axis, 60%);
+  bottom: 4.6rem;
+  width: min(680px, 72vw);
+  height: 150px;
+  transform: translateX(-50%);
+  perspective: 900px;
+  pointer-events: none;
+  transition: left .45s var(--ease-out);
+}
+.levitation-rings .ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid var(--gold-soft);
+  box-shadow: 0 0 34px rgba(198, 161, 91, .18), inset 0 0 34px rgba(198, 161, 91, .08);
+  transform: translate(-50%, -50%) rotateX(74deg);
+  animation: flagship-ring-orbit 70s linear infinite;
+}
+.levitation-rings .ring.r1 { width: 100%; border-style: dashed; opacity: .75; }
+.levitation-rings .ring.r2 {
+  width: 76%;
+  border-color: rgba(198, 161, 91, .65);
+  animation-duration: 52s;
+  animation-direction: reverse;
+}
+.levitation-rings .ring.r3 {
+  width: 52%;
+  border-width: 2px;
+  border-color: var(--gold);
+  animation: flagship-ring-breathe 7s ease-in-out infinite alternate;
+}
+@keyframes flagship-ring-orbit {
+  from { transform: translate(-50%, -50%) rotateX(74deg) rotateZ(0deg); }
+  to   { transform: translate(-50%, -50%) rotateX(74deg) rotateZ(360deg); }
+}
+@keyframes flagship-ring-breathe {
+  from { transform: translate(-50%, -50%) rotateX(74deg) scale(1); opacity: .8; }
+  to   { transform: translate(-50%, -50%) rotateX(74deg) scale(1.045); opacity: 1; }
+}
+
+/* ---------- 两侧光柱：金色体积光，纵向渐隐 ---------- */
+.light-pillars {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.light-pillars span {
+  position: absolute;
+  top: -6%;
+  width: clamp(46px, 6vw, 96px);
+  height: 112%;
+  background: linear-gradient(180deg,
+    rgba(245, 242, 236, .14) 0%,
+    rgba(198, 161, 91, .10) 42%,
+    transparent 88%);
+  filter: blur(16px);
+  mix-blend-mode: screen;
+  animation: flagship-pillar-breathe 9s ease-in-out infinite alternate;
+}
+.light-pillars span:nth-child(1) { left: 7%; transform: rotate(3deg); }
+.light-pillars span:nth-child(2) {
+  left: calc(var(--axis, 60%) - 3vw);
+  width: clamp(70px, 9vw, 140px);
+  opacity: .8;
+  animation-delay: -3s;
+}
+.light-pillars span:nth-child(3) { right: 5%; transform: rotate(-3deg); animation-delay: -6s; }
+@keyframes flagship-pillar-breathe {
+  from { opacity: .55; }
+  to   { opacity: 1; }
+}
+
+/* ---------- 明星护照：右侧悬浮玻璃卡组，3D 倾斜错落 ---------- */
+.passport-panel {
+  position: absolute;
+  z-index: 4;
+  right: clamp(1rem, 3vw, 3rem);
+  top: 7%;
+  width: min(262px, 24vw);
+  max-height: calc(100% - 9.5rem);
+  overflow-y: auto;
+  scrollbar-width: none;
+  display: flex;
+  flex-direction: column;
+  gap: .7rem;
+  padding: .4rem .2rem .8rem;
+  perspective: 1100px;
+  color: var(--paper);
+  font-family: var(--font-sans);
+}
+.passport-panel::-webkit-scrollbar { display: none; }
+.pp-card {
+  background: linear-gradient(155deg, rgba(28, 28, 32, .72), rgba(20, 20, 23, .55));
+  border: 1px solid rgba(198, 161, 91, .34);
+  border-radius: var(--radius-glass);
+  backdrop-filter: blur(18px) saturate(1.15);
+  -webkit-backdrop-filter: blur(18px) saturate(1.15);
+  box-shadow: 0 28px 56px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(245, 242, 236, .12);
+  padding: 1rem 1.1rem;
+  transform: rotateY(-7deg) translateZ(0);
+  transform-origin: right center;
+  transition: transform .45s var(--ease-out), border-color .3s;
+}
+.pp-card:nth-child(even) { transform: rotateY(-4deg) translateX(-10px); }
+.pp-card:nth-child(3) { transform: rotateY(-9deg) translateX(4px); }
+.pp-card:hover { transform: rotateY(0deg) translateX(0); border-color: var(--gold-soft); }
+.pp-head-card { border-color: rgba(198, 161, 91, .55); }
+.pp-empty { transform: none; }
+
+.pp-eyebrow,
+.pp-label {
+  margin: 0;
+  font-size: .62rem;
+  letter-spacing: .32em;
+  color: var(--gold);
+}
+.pp-eyebrow span,
+.pp-label span { color: var(--muted); letter-spacing: .18em; margin-left: .5em; }
+.pp-name {
+  margin: .45rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 1.9rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  line-height: 1.15;
+}
+.pp-id {
+  margin: .2rem 0 0;
+  font-family: var(--font-num);
+  font-size: .68rem;
+  letter-spacing: .26em;
+  color: var(--muted);
+}
+.pp-rows { margin: .8rem 0 0; display: flex; flex-direction: column; gap: .45rem; }
+.pp-rows-gap { margin-top: .9rem; padding-top: .8rem; border-top: 1px solid var(--line-dark); }
+.pp-rows div { display: flex; justify-content: space-between; gap: 1rem; }
+.pp-rows dt { flex: none; font-size: .72rem; letter-spacing: .18em; color: var(--muted); }
+.pp-rows dd {
+  margin: 0;
+  font-size: .82rem;
+  line-height: 1.5;
+  text-align: right;
+  color: var(--paper);
+  overflow-wrap: anywhere;
+}
+.pp-value { margin: .6rem 0 0; font-family: var(--font-serif); font-size: 1.1rem; }
+.pp-note { margin: .5rem 0 0; font-size: .74rem; line-height: 1.6; color: var(--muted); }
+
+.pp-meter-row { display: flex; align-items: center; gap: .8rem; margin-top: .7rem; }
+.pp-meter {
+  flex: 1;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(245, 242, 236, .14);
+  overflow: hidden;
+}
+.pp-meter-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold));
+  transition: width .6s var(--ease-out);
+}
+.pp-percent {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+.pp-score {
+  margin: .55rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--paper);
+  font-variant-numeric: tabular-nums;
+}
+.pp-score small { font-size: .72rem; color: var(--muted); letter-spacing: .14em; }
+.pp-pending {
+  margin: .55rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  color: var(--paper);
+}
+.pp-btn {
+  margin-top: .7rem;
+  background: none;
+  border: 1px solid var(--gold-soft);
+  border-radius: 999px;
+  color: var(--gold);
+  padding: .4rem 1rem;
+  font-size: .8rem;
+  letter-spacing: .14em;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.pp-btn:hover { background: var(--gold-faint); }
+.pp-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* ---------- 移动端：护照改为舞台下部堆叠（控制台之上），不遮人物上半身 ---------- */
+@media (max-width: 900px) {
+  .giant-name { font-size: clamp(5.5rem, 30vw, 9rem); top: 30%; opacity: .4; }
+  .levitation-rings { width: 92vw; bottom: 4.2rem; }
+  .light-pillars span:nth-child(2) { display: none; }
+  .passport-panel {
+    right: .75rem;
+    left: .75rem;
+    top: auto;
+    bottom: 4.9rem;
+    width: auto;
+    max-height: 32dvh;
+    perspective: none;
+  }
+  .pp-card,
+  .pp-card:nth-child(even),
+  .pp-card:nth-child(3) { transform: none; }
+  .pp-card:hover { transform: none; }
+  .pp-name { font-size: 1.5rem; }
+}
+
+/* ---------- 减少动态：氛围动画全关 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .levitation-rings .ring,
+  .light-pillars span { animation: none; }
+  .pp-card,
+  .pp-meter-fill { transition: none; }
+}
+
+/* 护照面板取代旧浮卡，避免右侧重叠 */
+.stage .float-card{display:none}

@@ -9,6 +9,8 @@ import { initDrawer } from "./modules/drawer.js";
 import { initLibrary } from "./modules/library.js";
 import { initRoster } from "./modules/roster.js";
 import { createToast, initNav, initGigs, initSettings, initAiPanels } from "./modules/panels.js";
+import { initAudition } from "./modules/audition.js";
+import { initPassport } from "./modules/passport.js";
 
 const toast = createToast();
 const client = createApiClient({ getConfig: () => loadConfig() });
@@ -43,6 +45,15 @@ const roster = initRoster({
 const { needConfig } = initSettings({ toast, client });
 initAiPanels({ state, toast, client, needConfig });
 initGigs({ toast });
+initPassport({ state });
+const audition = initAudition({
+  state,
+  toast,
+  onSelectStar: (star) => {
+    stage.renderStar(star);
+    nav.go("stage");
+  },
+});
 
 async function loadData() {
   const [rosterData, referenceData] = await Promise.all([
@@ -65,6 +76,7 @@ async function loadData() {
   roster.initTrackOptions();
   stage.renderStar(state.roster[0]);
   roster.renderArtists();
+  audition.render();
   library.renderRefs();
   drawer.renderDrawer();
   stage.renderAngle();

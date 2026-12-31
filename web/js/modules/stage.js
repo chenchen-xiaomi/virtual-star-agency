@@ -9,6 +9,7 @@ import { loadConfig, isImageConfigured } from "./state.js";
 import { createApiClient } from "./api.js";
 import { createGenerator, NOT_CONFIGURED_MESSAGE } from "./generation.js";
 import { openStorage, imageRecordToDataUrl } from "./storage.js";
+import { renderPassport } from "./passport.js";
 
 const POSE_ANGLES = { 入场: 0, 定点: 0, 挥手: 45, 转身: 180, 收尾: 315 };
 const FACING = { 0: "正面", 45: "侧前", 90: "侧面", 135: "侧背", 180: "背面", 225: "侧背", 270: "侧面", 315: "侧前" };
@@ -133,6 +134,9 @@ export function initStage({ state, toast, onHotspot, onApplyLook }) {
     const dressed = frames.length > 0 || !!view.portrait || hasLook;
 
     $("#starName").textContent = view.name;
+    const giant = $("#giantName");
+    if (giant) giant.textContent = view.name;
+    renderPassport(star, state);
     $("#starSeal").textContent = dressed ? "已定妆" : "待定妆";
     $("#figureInitial").textContent = view.name[0] || "星";
     $("#figNameV").textContent = view.name;

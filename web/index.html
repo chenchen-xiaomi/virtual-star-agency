@@ -7,12 +7,15 @@
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/stage.css">
-<link rel="stylesheet" href="css/components.css"></head>
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/flagship.css">
+<link rel="stylesheet" href="css/audition.css"></head>
 <body>
 <header class="topbar">
   <div class="brand"><span class="mark" aria-hidden="true"></span><div><strong>LUMIÈRE</strong><small>VIRTUAL STAR AGENCY · 虚拟明星经纪平台</small></div></div>
   <nav id="nav" aria-label="五区导航">
     <button data-view="stage" class="on">造型台 <i>STAGE</i></button>
+    <button data-view="audition">试镜间 <i>AUDITION</i></button>
     <button data-view="artists">艺人部 <i>ARTISTS</i></button>
     <button data-view="scout">星探台 <i>SCOUT</i></button>
     <button data-view="reference">资产库 <i>ARCHIVE</i></button>
@@ -32,7 +35,11 @@
     <div class="spotlight" aria-hidden="true"></div>
     <div class="dust" aria-hidden="true"></div>
     <div class="halo" aria-hidden="true"></div>
+    <div class="giant-name" id="giantName" aria-hidden="true">沈雾岚</div>
+    <div class="light-pillars" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="orbit" id="orbit" aria-hidden="true"></div>
+    <div class="levitation-rings" aria-hidden="true"><span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span></div>
+    <aside class="passport-panel" id="passportPanel" aria-label="明星护照"></aside>
     <aside class="stage-info">
       <p class="eyebrow">Styling Studio · 造型台</p>
       <h1><span id="starName">沈雾岚</span><span class="seal" id="starSeal">待定妆</span></h1>
@@ -91,6 +98,41 @@
     <div class="grain" aria-hidden="true"></div>
     <div class="flash" id="flash" aria-hidden="true"></div>
   </div>
+</section>
+
+<!-- 通告试镜间：三舱同场试镜，适配分真实计算 -->
+<section id="view-audition" class="view">
+  <div class="audition-head">
+    <div>
+      <p class="eyebrow">Audition Room · 通告试镜间</p>
+      <h2>Choose your virtual star.</h2>
+      <p class="audition-sub">三位明星同场试镜，适配分按赛道匹配、气质关键词、定妆状态与授权状态真实计算并给出理由；报价待经纪确认，不编造粉丝数与价格。</p>
+    </div>
+    <form class="brief-card" id="briefCard">
+      <p class="eyebrow">Brand Brief · 通告简报</p>
+      <label>通告类型
+        <select id="briefScene">
+          <option>广告代言</option><option>短剧</option><option>音乐</option>
+          <option>直播带货</option><option>游戏IP</option><option>古装</option><option>年代剧</option>
+        </select>
+      </label>
+      <label>简报（示例，可改）<textarea id="briefText" rows="3">高定珠宝品牌年度代言，红毯造型，平面 + TVC，气质清冷高级</textarea></label>
+      <label>气质关键词（逗号分隔）<input id="briefKeywords" value="清冷,高级,大气"></label>
+      <button type="button" id="auditionRun" class="gold">开始试镜 · 选三位候选人</button>
+    </form>
+  </div>
+  <div class="audition-stage" id="auditionStage"></div>
+  <div class="audition-console">
+    <label>授权范围
+      <select id="licenseScope"><option>全媒体商用</option><option>社交媒体</option><option>平面广告</option><option>短剧出演</option><option>直播出镜</option></select>
+    </label>
+    <label>授权时长
+      <select id="licenseMonths"><option>3</option><option>6</option><option selected>12</option><option>24</option></select> 个月
+    </label>
+    <button type="button" id="confirmCasting" class="gold">确认选角</button>
+    <button type="button" id="exportCasting">导出选角单</button>
+  </div>
+  <div id="auditionResult" class="audition-result" aria-live="polite"></div>
 </section>
 
 <!-- 艺人部：纸白名册，杂志封面卡 -->

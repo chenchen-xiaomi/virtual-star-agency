@@ -1,0 +1,417 @@
+/* 通告试镜间：教堂式光柱大厅 + 全息玻璃舱 + 金环舞台（概念图 v2）。
+   三色纪律：影棚黑 / 暖纸白 / 哑光香槟金，无蓝紫渐变；变量来自 tokens.css。 */
+
+#view-audition {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -10%, var(--gold-faint), transparent 60%),
+    linear-gradient(180deg, var(--stage-2), var(--black) 55%);
+  color: var(--paper);
+  padding: clamp(20px, 4vw, 48px) clamp(16px, 4vw, 56px) clamp(28px, 5vw, 64px);
+}
+
+/* 光柱：竖直暖光柱列 + 地面反光，纯氛围层不挡交互 */
+#view-audition::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(90deg,
+      transparent 0 9%,
+      rgba(245, 242, 236, .045) 11%,
+      rgba(198, 161, 91, .09) 12.5%,
+      rgba(245, 242, 236, .045) 14%,
+      transparent 16% 25%),
+    radial-gradient(ellipse 70% 34% at 50% 108%, rgba(198, 161, 91, .14), transparent 65%);
+  mask-image: linear-gradient(180deg, #000 55%, transparent 96%);
+}
+
+/* ---------- Brief 表单（右上品牌 brief 卡的表单面） ---------- */
+#view-audition label { color: var(--muted); font-size: 13px; letter-spacing: .04em; }
+
+#view-audition select,
+#view-audition input,
+#view-audition textarea {
+  background: rgba(20, 20, 23, .72);
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius-card);
+  color: var(--paper);
+  font: inherit;
+  padding: 10px 12px;
+  backdrop-filter: blur(10px);
+}
+#view-audition select:focus,
+#view-audition input:focus,
+#view-audition textarea:focus {
+  outline: none;
+  border-color: var(--gold-soft);
+  box-shadow: 0 0 0 3px var(--gold-faint);
+}
+#briefText { width: 100%; min-height: 76px; resize: vertical; line-height: 1.6; }
+
+.audition-example-note {
+  color: var(--gold);
+  font-size: 12.5px;
+  letter-spacing: .06em;
+  margin: 0 0 8px;
+}
+
+#auditionRun,
+#confirmCasting {
+  background: linear-gradient(180deg, #d8ba7e, var(--gold));
+  border: 1px solid var(--gold-soft);
+  border-radius: 999px;
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: .08em;
+  padding: 12px 30px;
+  transition: transform .35s var(--ease-out), box-shadow .35s var(--ease-out);
+}
+#auditionRun:hover,
+#confirmCasting:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 32px rgba(198, 161, 91, .28);
+}
+
+#exportCasting {
+  background: transparent;
+  border: 1px solid var(--gold-soft);
+  border-radius: 999px;
+  color: var(--paper);
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: .08em;
+  padding: 12px 26px;
+  transition: border-color .3s, background .3s;
+}
+#exportCasting:hover { border-color: var(--gold); background: var(--gold-faint); }
+
+/* ---------- 三舱舞台 ---------- */
+#auditionStage,
+.audition-stage {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 40px);
+  align-items: end;
+  margin-top: clamp(28px, 5vh, 56px);
+}
+
+.audition-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--muted);
+  letter-spacing: .12em;
+  padding: 64px 0;
+}
+
+.capsule {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform .6s var(--ease-out);
+}
+
+/* 玻璃圆柱舱：拱顶 + 竖向高光 + 细金边 */
+.capsule-glass {
+  position: relative;
+  width: min(100%, 320px);
+  aspect-ratio: 9 / 15;
+  overflow: hidden;
+  border-radius: 999px 999px 14px 14px;
+  border: 1px solid rgba(245, 242, 236, .22);
+  background: linear-gradient(180deg, rgba(245, 242, 236, .07), rgba(11, 11, 13, .35) 70%);
+  box-shadow:
+    inset 0 0 60px rgba(245, 242, 236, .06),
+    inset 0 -40px 60px rgba(11, 11, 13, .55),
+    0 30px 60px rgba(0, 0, 0, .5);
+}
+.capsule-glass::before,
+.capsule-glass::after {
+  content: "";
+  position: absolute;
+  top: 4%;
+  bottom: 6%;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, rgba(245, 242, 236, .5), transparent);
+  pointer-events: none;
+}
+.capsule-glass::before { left: 9%; }
+.capsule-glass::after { right: 9%; opacity: .55; }
+
+.capsule-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  filter: saturate(.96);
+}
+
+.capsule-shine {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(105deg, transparent 32%, rgba(245, 242, 236, .13) 45%, transparent 58%),
+    radial-gradient(ellipse 80% 30% at 50% 0%, rgba(198, 161, 91, .18), transparent 70%);
+}
+
+/* 无定妆照：档案袋封面，明确待定妆，不拿占位图冒充 */
+.capsule-archive {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--muted);
+  letter-spacing: .3em;
+  font-size: 13px;
+  background:
+    repeating-linear-gradient(180deg, transparent 0 46px, var(--line-dark) 46px 47px),
+    var(--stage-3);
+}
+.capsule-archive-name {
+  font-family: var(--font-serif);
+  font-size: 34px;
+  letter-spacing: .18em;
+  color: var(--paper);
+}
+
+/* 金环底座 */
+.capsule-base {
+  width: min(112%, 360px);
+  height: 34px;
+  margin-top: -14px;
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse at center, transparent 52%, var(--gold-soft) 54%, transparent 58%),
+    radial-gradient(ellipse at center, rgba(198, 161, 91, .22), transparent 70%);
+  border-top: 1px solid var(--gold-soft);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .55), 0 0 34px rgba(198, 161, 91, .12);
+}
+
+/* 推荐者升起 + 光环 + 金印 */
+.capsule.recommended { transform: translateY(-22px); z-index: 2; }
+.capsule.recommended .capsule-glass {
+  border-color: var(--gold-soft);
+  box-shadow:
+    inset 0 0 70px rgba(198, 161, 91, .12),
+    inset 0 -40px 60px rgba(11, 11, 13, .5),
+    0 0 0 1px var(--gold-faint),
+    0 36px 80px rgba(0, 0, 0, .6),
+    0 0 90px rgba(198, 161, 91, .22);
+}
+.capsule.recommended::before {
+  content: "";
+  position: absolute;
+  top: -46px;
+  left: 50%;
+  width: 240px;
+  height: 240px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  border: 1px solid var(--gold-soft);
+  background: radial-gradient(circle, transparent 58%, rgba(198, 161, 91, .14) 72%, transparent 78%);
+  pointer-events: none;
+  animation: audition-halo 7s linear infinite;
+}
+@keyframes audition-halo {
+  from { transform: translateX(-50%) rotate(0deg); }
+  to { transform: translateX(-50%) rotate(360deg); }
+}
+
+.capsule-seal {
+  position: absolute;
+  top: -14px;
+  right: 2%;
+  z-index: 3;
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  transform: rotate(10deg);
+  background: radial-gradient(circle at 35% 30%, #e6cf9a, var(--gold) 58%, var(--gold-deep));
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: .14em;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .5), inset 0 0 0 2px rgba(28, 26, 22, .25), inset 0 0 0 5px rgba(245, 242, 236, .35);
+}
+.capsule-seal span { font-size: 8.5px; letter-spacing: .22em; font-family: var(--font-sans); }
+
+/* ---------- 候选人玻璃卡 ---------- */
+.capsule-card {
+  width: min(100%, 340px);
+  margin-top: 20px;
+  padding: 20px 22px 22px;
+  border-radius: var(--radius-glass);
+  border: 1px solid var(--line-dark);
+  background: rgba(20, 20, 23, .66);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, .45);
+}
+.capsule.recommended .capsule-card { border-color: var(--gold-soft); }
+
+.capsule-eyebrow {
+  margin: 0;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: .34em;
+}
+.capsule-name {
+  margin: 8px 0 2px;
+  font-family: var(--font-serif);
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: .1em;
+}
+.capsule-role { margin: 0; color: var(--muted); font-size: 13.5px; }
+
+.capsule-score {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 16px;
+}
+.capsule-score-num {
+  font-family: var(--font-num);
+  font-size: 38px;
+  line-height: 1;
+  color: var(--gold);
+}
+.capsule-score-label { color: var(--muted); font-size: 12px; letter-spacing: .1em; }
+.capsule-score-bar {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--line-dark);
+  overflow: hidden;
+  align-self: center;
+}
+.capsule-score-bar i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold));
+  transition: width .7s var(--ease-out);
+}
+
+.capsule-reasons {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+.capsule-reasons li::before { content: "— "; color: var(--gold); }
+
+.capsule-license {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-dark);
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.capsule-swap {
+  display: block;
+  margin-top: 16px;
+}
+.capsule-swap-select { width: 100%; margin-top: 6px; }
+
+.capsule-stage-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 11px 0;
+  border-radius: 999px;
+  border: 1px solid var(--gold-soft);
+  background: transparent;
+  color: var(--paper);
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: .14em;
+  transition: background .3s, border-color .3s;
+}
+.capsule-stage-btn:hover { background: var(--gold-faint); border-color: var(--gold); }
+
+/* ---------- 底部控制台 + 确认单 ---------- */
+.audition-console {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 18px;
+  margin-top: clamp(30px, 5vh, 54px);
+  padding: 18px 22px;
+  border-radius: var(--radius-glass);
+  border: 1px solid var(--line-dark);
+  background: rgba(20, 20, 23, .66);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, .45);
+}
+
+#auditionResult { margin-top: 22px; }
+#auditionResult:empty { margin-top: 0; }
+
+.casting-sheet {
+  max-width: 680px;
+  margin-inline: auto;
+  padding: 28px 32px;
+  border-radius: var(--radius-glass);
+  border: 1px solid var(--gold-soft);
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, var(--gold-faint), transparent 65%),
+    rgba(20, 20, 23, .78);
+  backdrop-filter: blur(14px);
+}
+.casting-eyebrow { margin: 0; color: var(--gold); font-size: 11px; letter-spacing: .34em; }
+.casting-sheet h3 {
+  margin: 10px 0 18px;
+  font-family: var(--font-serif);
+  font-size: 32px;
+  letter-spacing: .1em;
+}
+.casting-sheet dl { margin: 0; display: grid; gap: 10px; }
+.casting-sheet dl > div {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line-dark);
+}
+.casting-sheet dt { color: var(--muted); font-size: 13px; letter-spacing: .08em; }
+.casting-sheet dd { margin: 0; line-height: 1.6; word-break: break-word; }
+
+/* ---------- 移动端单列 ---------- */
+@media (max-width: 860px) {
+  #auditionStage,
+  .audition-stage { grid-template-columns: 1fr; gap: 44px; }
+  .capsule.recommended { transform: none; order: -1; }
+  .capsule-glass { width: min(78vw, 300px); }
+  .audition-console { flex-direction: column; align-items: stretch; }
+  #confirmCasting, #exportCasting, #auditionRun { width: 100%; }
+  .casting-sheet { padding: 22px 20px; }
+  .casting-sheet dl > div { grid-template-columns: 80px 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #view-audition *,
+  #view-audition *::before,
+  #view-audition *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .capsule.recommended { transform: none; }
+}
