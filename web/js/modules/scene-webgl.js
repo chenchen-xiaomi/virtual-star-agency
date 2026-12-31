@@ -202,8 +202,8 @@ export function initSceneWebGL({ stageEl } = {}) {
   let W = H;
 
   const waist = new THREE.Group();
-  const orbitA = makeOrbitRing(H * 0.235, 0.014, 1.14, -0.16, 0.8);
-  const orbitB = makeOrbitRing(H * 0.285, 0.010, 1.34, 0.22, 0.55);
+  const orbitA = makeOrbitRing(H * 0.235, 0.012, 0.94, -0.10, 0.62);
+  const orbitB = makeOrbitRing(H * 0.285, 0.009, 1.06, 0.14, 0.42);
   waist.add(orbitA, orbitB);
   scene.add(waist);
 

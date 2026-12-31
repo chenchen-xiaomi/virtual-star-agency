@@ -365,3 +365,20 @@
   .figure-wrap { top: 24%; bottom: calc(var(--bottomnav-h) + var(--safe-bottom) + 11rem); }
   .stage-info { padding: 1rem 1.1rem; }
 }
+
+/* 人物融合：暖色轮廓光 + 接触阴影 + 倒影；UI 克制化 */
+.figure.has-photo img.fig-photo {
+  filter: sepia(.16) saturate(1.06) contrast(1.04) brightness(1.03)
+    drop-shadow(0 0 22px rgba(198,161,91,.38)) drop-shadow(0 30px 40px rgba(0,0,0,.6));
+}
+.figure-wrap {
+  background: radial-gradient(ellipse 62% 7% at 50% 99%, rgba(0,0,0,.68), transparent 70%);
+}
+.figure.has-photo {
+  -webkit-box-reflect: below 2px linear-gradient(transparent 60%, rgba(255,255,255,.20));
+}
+.stage-info {
+  background: none; border: 0; box-shadow: none; backdrop-filter: none;
+  padding: 0; text-shadow: 0 2px 24px rgba(0,0,0,.85);
+}
+.passport-panel { width: min(248px, 22vw); opacity: .94; }
