@@ -26,7 +26,7 @@ test("缺定妆照与权利时完整度下降并列出缺项", () => {
 
 test("试镜适配分：赛道+关键词+定妆+授权真实计分", () => {
   const { score, reasons } = scoreCandidate(full, { scene: "广告代言", keywords: ["清冷"] });
-  assert.equal(score, 38 + 12 + 18 + 10 + 10);
+  assert.equal(score, 32 + 12 + 18 + 10 + 10);
   assert.ok(reasons.length >= 3);
 });
 

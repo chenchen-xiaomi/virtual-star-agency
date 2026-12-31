@@ -39,34 +39,42 @@ export function scoreCandidate(star, brief = {}) {
     const aliases = SCENE_ALIASES[scene] || [scene];
     const tracks = Array.isArray(star?.tracks) ? star.tracks : [];
     const role = String(star?.role || "");
-    const trackHit = tracks.find((t) => aliases.some((a) => String(t).includes(a) || a.includes(String(t))));
+    const trackIdx = tracks.findIndex((t) => aliases.some((a) => String(t).includes(a) || a.includes(String(t))));
     const roleHit = aliases.find((a) => role.includes(a));
-    if (trackHit || roleHit) {
-      score += 38;
-      reasons.push(trackHit ? `赛道匹配：档案赛道含「${trackHit}」（+38）` : `角色匹配：定位含「${scene}」（+38）`);
+    if (trackIdx >= 0 || roleHit) {
+      // 主赛道满分，副赛道略低，拉开真实区分度。
+      const trackScore = trackIdx === 0 ? 38 : trackIdx > 0 ? 32 : 30;
+      score += trackScore;
+      reasons.push(trackIdx >= 0
+        ? `赛道匹配：${trackIdx === 0 ? "主赛道" : "副赛道"}含「${tracks[trackIdx]}」（+${trackScore}）`
+        : `角色匹配：定位含「${scene}」（+${trackScore}）`);
     } else {
       reasons.push(`赛道未直接匹配「${scene}」（+0）`);
     }
   }
 
-  const haystack = [
-    star?.dna?.temperament,
-    star?.persona?.personality,
-    star?.tagline,
-  ].filter(Boolean).join(" ");
+  // 关键词命中位置权重不同：气质字段最贴合，其次人设，再次 tagline。
+  const fields = [
+    ["气质", String(star?.dna?.temperament || ""), 12],
+    ["人设", String(star?.persona?.personality || ""), 8],
+    ["tagline", String(star?.tagline || ""), 5],
+  ];
   let keywordScore = 0;
   for (const keyword of keywords) {
-    if (!haystack.includes(keyword)) continue;
+    const hit = fields.find(([, text]) => text.includes(keyword));
+    if (!hit) continue;
+    const [fieldName, , weight] = hit;
     if (keywordScore < 24) {
-      keywordScore += 12;
-      reasons.push(`气质/人设命中关键词「${keyword}」（+12）`);
+      const gained = Math.min(weight, 24 - keywordScore);
+      keywordScore += gained;
+      reasons.push(`${fieldName}命中关键词「${keyword}」（+${gained}）`);
     } else {
-      reasons.push(`气质/人设命中关键词「${keyword}」（关键词分已达上限 24）`);
+      reasons.push(`${fieldName}命中关键词「${keyword}」（关键词分已达上限 24）`);
     }
   }
   score += Math.min(keywordScore, 24);
   if (keywords.length && keywordScore === 0) {
-    reasons.push("气质/人设未命中 brief 关键词（+0）");
+    reasons.push("气质/人设/tagline 未命中 brief 关键词（+0）");
   }
 
   if (star?.portrait) {
