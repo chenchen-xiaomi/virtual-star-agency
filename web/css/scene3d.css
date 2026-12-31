@@ -117,12 +117,12 @@
   object-position: center 12%;
   /* 四边羽化：照片融入影棚，不再是矩形相框；脚部渐隐落入光池 */
   -webkit-mask-image:
-    radial-gradient(ellipse 66% 62% at 50% 40%, #000 46%, transparent 94%),
-    linear-gradient(180deg, #000 82%, transparent 99%);
+    radial-gradient(ellipse 68% 78% at 50% 44%, #000 58%, transparent 96%),
+    linear-gradient(180deg, #000 96%, transparent 100%);
   -webkit-mask-composite: source-in;
   mask-image:
-    radial-gradient(ellipse 66% 62% at 50% 40%, #000 46%, transparent 94%),
-    linear-gradient(180deg, #000 82%, transparent 99%);
+    radial-gradient(ellipse 68% 78% at 50% 44%, #000 58%, transparent 96%),
+    linear-gradient(180deg, #000 96%, transparent 100%);
   mask-composite: intersect;
   filter: drop-shadow(0 34px 44px rgba(0, 0, 0, .55));
 }
@@ -244,9 +244,9 @@
   transform-style: preserve-3d;
 }
 .capsule { transform-style: preserve-3d; }
-.capsule:nth-child(1) { transform: rotateY(7deg) translateZ(-70px); }
-.capsule:nth-child(3) { transform: rotateY(-7deg) translateZ(-70px); }
-.capsule.recommended { transform: translateZ(90px); }
+.capsule:nth-child(1) { transform: rotateY(6deg) translateZ(-28px); }
+.capsule:nth-child(3) { transform: rotateY(-6deg) translateZ(-28px); }
+.capsule.recommended { transform: translateZ(42px); }
 .capsule.recommended .capsule-glass { transform: translateY(-16px) scale(1.035); }
 .capsule-glass {
   border-color: rgba(245, 242, 236, .34);
@@ -317,3 +317,6 @@
 .pp-btn { margin-top: .45rem; padding: .3rem .85rem; font-size: .74rem; }
 .pp-meter-row { margin-top: .45rem; }
 .pp-percent { font-size: 1.1rem; }
+
+/* 终审修复：脚部不渐隐、状态签不压脚 */
+.figure.has-photo .fig-state { display: none; }
