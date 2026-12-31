@@ -428,3 +428,8 @@
 .stage-info h1 { font-size: clamp(1.9rem, 2.6vw, 2.6rem); }
 .figure-wrap { top: 2%; bottom: 29.5%; }
 .stage-info .persona { -webkit-line-clamp: 1; }
+
+/* 核查修复2：全身不裁脚/巨字字距/左侧去重复标题 */
+.figure img.fig-photo { object-fit: contain; object-position: bottom center; }
+.giant-name { font-size: clamp(5rem, 10.5vw, 12rem); letter-spacing: .16em; }
+.stage-info h1 { display: none; }
