@@ -13,9 +13,9 @@ import * as THREE from "../../vendor/three.module.js";
 
 const GOLD = 0xc6a15b;
 const WARM_WHITE = 0xf5f2ec;
-const AXIS_X = 0.62; // 人物轴线（屏幕宽度百分比）
-const WAIST_Y = 0.48; // 腰部（屏幕高度百分比）
-const FEET_Y = 0.76; // 脚下（屏幕高度百分比）
+const AXIS_X = 0.52; // 人物轴线（屏幕宽度百分比）
+const WAIST_Y = 0.45; // 腰部（屏幕高度百分比）
+const FEET_Y = 0.72; // 脚下（屏幕高度百分比）
 const CAMERA_Z = 10;
 const FOV = 45;
 
