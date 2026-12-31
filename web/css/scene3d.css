@@ -442,3 +442,8 @@
     linear-gradient(180deg, #000 99%, transparent 100%);
 }
 .giant-name { font-size: clamp(4.6rem, 9.5vw, 11rem); letter-spacing: .34em; }
+
+/* 核查修复4：人物右移巨字居中，中字露出（同概念图构图） */
+.stage { --axis: 56%; }
+.giant-name { left: 47%; }
+.angle-read { left: 56%; }
