@@ -190,7 +190,7 @@ export function initAudition({ state, toast, onSelectStar } = {}) {
     keywords: (els.keywords?.value || "").split(/[,，、\s]+/).map((k) => k.trim()).filter(Boolean),
   });
 
-  function capsuleHtml(cand, index, recommendedIdx, roster) {
+  function capsuleHtml(cand, index, recommendedIdx, roster, slot = index) {
     const { star, score, reasons } = cand;
     const recommended = index === recommendedIdx;
     const portrait = star.portrait
@@ -208,7 +208,7 @@ export function initAudition({ state, toast, onSelectStar } = {}) {
       </div>
       <div class="capsule-base" aria-hidden="true"></div>
       <div class="capsule-card">
-        <p class="capsule-eyebrow">CANDIDATE ${"ABC"[index] || index + 1}</p>
+        <p class="capsule-eyebrow">CANDIDATE ${"ABC"[slot] || slot + 1}${recommended ? " · 推荐" : ""}</p>
         <h3 class="capsule-name">${escapeHtml(star.name)}</h3>
         <p class="capsule-role">${escapeHtml(star.role || (star.tracks || []).join(" / "))}</p>
         <div class="capsule-score">
@@ -233,7 +233,12 @@ export function initAudition({ state, toast, onSelectStar } = {}) {
       return;
     }
     const recommendedIdx = candidates.reduce((best, c, i) => (c.score > candidates[best].score ? i : best), 0);
-    els.stage.innerHTML = candidates.map((c, i) => capsuleHtml(c, i, recommendedIdx, roster)).join("");
+    // 推荐者站 C 位（中间舱升起），其余按分数分列两侧。
+    const slots = candidates.length === 3
+      ? (() => { const rest = candidates.map((_, i) => i).filter((i) => i !== recommendedIdx); return [rest[0], recommendedIdx, rest[1]]; })()
+      : candidates.map((_, i) => i);
+    els.stage.innerHTML = slots.map((candIdx, slot) =>
+      capsuleHtml(candidates[candIdx], candIdx, recommendedIdx, roster, slot)).join("");
   }
 
   function render() {

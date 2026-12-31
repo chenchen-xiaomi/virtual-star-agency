@@ -358,5 +358,33 @@ export function initStage({ state, toast, onHotspot, onApplyLook }) {
     hotspot.addEventListener("click", () => onHotspot(hotspot.dataset.part));
   });
 
+  /* ---------- 3D 空间视差：鼠标位置驱动图层纵深（--mx/--my -1..1，平滑插值） ---------- */
+  const stageEl = $("#stage");
+  let targetX = 0, targetY = 0, curX = 0, curY = 0, parallaxRaf = null;
+  const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  function parallaxStep() {
+    curX += (targetX - curX) * 0.06;
+    curY += (targetY - curY) * 0.06;
+    stageEl.style.setProperty("--mx", curX.toFixed(3));
+    stageEl.style.setProperty("--my", curY.toFixed(3));
+    if (Math.abs(targetX - curX) > 0.001 || Math.abs(targetY - curY) > 0.001) {
+      parallaxRaf = requestAnimationFrame(parallaxStep);
+    } else {
+      parallaxRaf = null;
+    }
+  }
+  if (!reducedMotion) {
+    stageEl.addEventListener("pointermove", (event) => {
+      const rect = stageEl.getBoundingClientRect();
+      targetX = ((event.clientX - rect.left) / rect.width - 0.5) * 2;
+      targetY = ((event.clientY - rect.top) / rect.height - 0.5) * 2;
+      parallaxRaf ??= requestAnimationFrame(parallaxStep);
+    });
+    stageEl.addEventListener("pointerleave", () => {
+      targetX = 0; targetY = 0;
+      parallaxRaf ??= requestAnimationFrame(parallaxStep);
+    });
+  }
+
   return { renderAngle, setAngle, renderStar };
 }

@@ -1,0 +1,301 @@
+/* 3D 空间层（2026-12-31 审核修复）：真透视场景而非平面叠卡。
+   舞台：perspective + 图层 translateZ 纵深 + 鼠标视差（stage.js 写 --mx/--my）。
+   人物去卡片化：定妆照边缘羽化融入影棚，站在金环舞台上，前环穿插腿部。
+   试镜间：brief 卡右置、三舱透视、C 位升起、金印不裁切、控制台均衡。 */
+
+/* ================= 舞台 3D 场景 ================= */
+.stage {
+  --axis: 56%;
+  --mx: 0;
+  --my: 0;
+  perspective: 1500px;
+  perspective-origin: calc(50% + var(--mx) * 6%) calc(42% + var(--my) * 5%);
+  background:
+    radial-gradient(90% 55% at var(--axis) -5%, rgba(198, 161, 91, .14), transparent 55%),
+    radial-gradient(120% 85% at var(--axis) 40%, #1d1b20 0, #100f12 48%, var(--black) 80%);
+}
+/* 教堂拱柱背景层：最远纵深，随视差反向慢移 */
+.stage::before {
+  content: "";
+  position: absolute; inset: -6% -8%;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(90deg,
+      transparent 0 11%,
+      rgba(245, 242, 236, .05) 12.2%,
+      rgba(198, 161, 91, .10) 13%,
+      rgba(245, 242, 236, .05) 13.8%,
+      transparent 15% 24%),
+    radial-gradient(ellipse 75% 42% at var(--axis) 108%, rgba(198, 161, 91, .16), transparent 65%);
+  mask-image: linear-gradient(180deg, #000 62%, transparent 97%);
+  transform: translate3d(calc(var(--mx) * -18px), calc(var(--my) * -10px), -260px) scale(1.22);
+}
+/* 地面镜面：下半部反光纵深 */
+.stage::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: 0; height: 30%;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 46% 90% at var(--axis) 0%, rgba(198, 161, 91, .20), transparent 62%),
+    linear-gradient(180deg, transparent, rgba(0, 0, 0, .55));
+  transform: translate3d(calc(var(--mx) * -8px), 0, -60px);
+}
+
+.giant-name {
+  left: 55%;
+  top: 40%;
+  font-size: clamp(9rem, 27vw, 26rem);
+  color: rgba(245, 242, 236, .075);
+  -webkit-text-stroke: 1px rgba(198, 161, 91, .38);
+  opacity: 1;
+  transform: translate(-50%, -50%)
+    translate3d(calc(var(--mx) * -30px), calc(var(--my) * -16px), -190px);
+}
+.halo {
+  width: min(680px, 84vh);
+  transform: translate(-50%, -50%)
+    translate3d(calc(var(--mx) * -20px), calc(var(--my) * -12px), -120px) scale(1.12);
+}
+.beam, .spotlight, .dust, .light-pillars {
+  transform: translate3d(calc(var(--mx) * -12px), 0, -80px);
+}
+.carpet { transform: translateX(-50%) translate3d(calc(var(--mx) * -10px), 0, -40px); }
+.pedestal { z-index: 2; transform: translateX(-50%) translateZ(10px); }
+
+/* 人物：去卡片化，站在舞台上 */
+.figure-wrap {
+  z-index: 3;
+  top: 1.2%;
+  bottom: 5.6rem;
+  transform: translateX(-50%) translateZ(70px)
+    rotateY(calc(var(--mx) * 4.5deg)) rotateX(calc(var(--my) * -2.5deg));
+  transform-style: preserve-3d;
+}
+/* 腰部天体环：前弧穿过人物前方，制造前后穿插 */
+.figure-wrap::before {
+  content: "";
+  position: absolute;
+  left: 50%; top: 57%;
+  width: 168%; aspect-ratio: 3.4;
+  z-index: 5;
+  pointer-events: none;
+  border-radius: 50%;
+  border: 1px solid rgba(198, 161, 91, .55);
+  box-shadow: 0 0 26px rgba(198, 161, 91, .28), inset 0 0 26px rgba(198, 161, 91, .12);
+  transform: translate(-50%, -50%) rotateX(74deg) rotateZ(-4deg) translateZ(30px);
+  mask-image: linear-gradient(180deg, transparent 42%, #000 58%);
+}
+/* 肩部细环：反向倾斜的第二轨道 */
+.figure-wrap::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: 30%;
+  width: 142%; aspect-ratio: 3.8;
+  z-index: 5;
+  pointer-events: none;
+  border-radius: 50%;
+  border: 1px dashed rgba(198, 161, 91, .38);
+  transform: translate(-50%, -50%) rotateX(76deg) rotateZ(5deg) translateZ(24px);
+  mask-image: linear-gradient(180deg, transparent 46%, #000 62%);
+  animation: scene-ring-spin 46s linear infinite;
+}
+@keyframes scene-ring-spin {
+  to { transform: translate(-50%, -50%) rotateX(76deg) rotateZ(365deg) translateZ(24px); }
+}
+.figure.has-photo {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  overflow: visible;
+  -webkit-box-reflect: below 6px linear-gradient(transparent 78%, rgba(255, 255, 255, .10));
+}
+.figure.has-photo::before, .figure.has-photo::after { display: none; }
+.figure.has-photo img.fig-photo {
+  object-position: center 12%;
+  /* 四边羽化：照片融入影棚，不再是矩形相框；脚部渐隐落入光池 */
+  -webkit-mask-image:
+    radial-gradient(ellipse 74% 66% at 50% 40%, #000 56%, transparent 97%),
+    linear-gradient(180deg, #000 82%, transparent 99%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(ellipse 74% 66% at 50% 40%, #000 56%, transparent 97%),
+    linear-gradient(180deg, #000 82%, transparent 99%);
+  mask-composite: intersect;
+  filter: drop-shadow(0 34px 44px rgba(0, 0, 0, .55));
+}
+.figure.has-photo .fig-state {
+  bottom: -.4rem;
+  left: 50%; right: auto;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: rgba(18, 18, 21, .62);
+  border: 1px solid rgba(198, 161, 91, .35);
+  border-radius: 999px;
+  padding: .32rem .95rem;
+  backdrop-filter: blur(10px);
+  letter-spacing: .18em;
+  font-size: .7rem;
+}
+.figure.has-photo .fig-no { display: none; }
+
+/* 前景金环 + 轨道刻度：压在人物脚前 */
+.levitation-rings {
+  z-index: 4;
+  bottom: 4.9rem;
+  width: min(780px, 80vw);
+  transform: translateX(-50%) translateZ(110px)
+    translate3d(calc(var(--mx) * 14px), calc(var(--my) * 6px), 0);
+}
+.orbit {
+  z-index: 4;
+  bottom: 4.55rem;
+  width: min(700px, 74vw);
+  transform: translateX(-50%) translateZ(96px)
+    translate3d(calc(var(--mx) * 11px), calc(var(--my) * 5px), 0);
+}
+.angle-read { z-index: 6; bottom: 3.7rem; }
+
+/* 左侧编辑区：前景层，印章不再被压 */
+.stage-info {
+  z-index: 6;
+  width: min(350px, 30vw);
+  transform: translateZ(120px) translate3d(calc(var(--mx) * 10px), calc(var(--my) * 6px), 0);
+}
+.stage-info h1 { font-size: clamp(3.4rem, 6.4vw, 5.6rem); }
+.stage-info h1 .seal {
+  margin-top: 0;
+  align-self: center;
+  background: rgba(11, 11, 13, .55);
+  backdrop-filter: blur(6px);
+}
+
+/* 护照面板：真悬浮前景，完整入屏不截断 */
+.passport-panel {
+  z-index: 6;
+  top: 4.5%;
+  width: min(288px, 25vw);
+  max-height: calc(100% - 8.2rem);
+  gap: .55rem;
+  transform: translateZ(150px) translate3d(calc(var(--mx) * 16px), calc(var(--my) * 9px), 0);
+}
+.pp-card { padding: .8rem 1rem; }
+.pp-name { font-size: 1.55rem; }
+.pp-rows { gap: .32rem; margin-top: .55rem; }
+.pp-note { display: none; }
+.passport-panel::after {
+  content: "STAR PASSPORT · 滚动查看全部";
+  text-align: center;
+  font-size: .6rem;
+  letter-spacing: .3em;
+  color: rgba(245, 242, 236, .4);
+  padding: .2rem 0 .4rem;
+}
+
+/* 热区：常显小标签，不悬停也知道可点 */
+.hotspot { opacity: .92; z-index: 7; }
+.hotspot em { opacity: .92; font-size: .68rem; padding: .16rem .6rem; }
+.hotspot:hover em, .hotspot:focus-visible em { opacity: 1; border-color: var(--gold-soft); }
+
+.console { z-index: 8; }
+.drawer { z-index: 9; }
+
+/* ================= 试镜间 3D 修复 ================= */
+#view-audition { perspective: 1600px; }
+.audition-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 440px);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: start;
+}
+.audition-head h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 4.6vw, 4rem);
+  font-weight: 600;
+  line-height: 1.15;
+  margin: .4rem 0 .8rem;
+}
+.audition-sub { color: var(--muted); line-height: 1.8; max-width: 34em; margin: 0; }
+.brief-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 24px;
+  border-radius: var(--radius-glass);
+  border: 1px solid rgba(198, 161, 91, .38);
+  background: linear-gradient(160deg, rgba(28, 28, 32, .82), rgba(20, 20, 23, .62));
+  backdrop-filter: blur(18px);
+  box-shadow: 0 34px 70px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(245, 242, 236, .12);
+  transform: rotateY(-4deg) translateZ(40px);
+  transform-origin: right center;
+}
+.brief-card label { display: flex; flex-direction: column; gap: 6px; }
+.brief-card select, .brief-card input, .brief-card textarea { width: 100%; box-sizing: border-box; }
+#briefText { min-height: 58px; }
+#auditionRun { align-self: flex-start; }
+
+.audition-stage {
+  align-items: start;
+  padding-top: 30px;
+  transform-style: preserve-3d;
+}
+.capsule { transform-style: preserve-3d; }
+.capsule:nth-child(1) { transform: rotateY(7deg) translateZ(-70px); }
+.capsule:nth-child(3) { transform: rotateY(-7deg) translateZ(-70px); }
+.capsule.recommended {
+  transform: translateY(-16px) translateZ(90px) scale(1.035);
+}
+.capsule-glass {
+  border-color: rgba(245, 242, 236, .34);
+  box-shadow:
+    inset 0 0 0 1px rgba(245, 242, 236, .08),
+    inset 26px 0 44px -22px rgba(245, 242, 236, .35),
+    inset -26px 0 44px -22px rgba(0, 0, 0, .7),
+    inset 0 -50px 70px rgba(11, 11, 13, .6),
+    0 40px 80px rgba(0, 0, 0, .6);
+}
+.capsule-img { object-position: center 10%; }
+.capsule-base {
+  height: 44px;
+  margin-top: -20px;
+  border: 1px solid rgba(198, 161, 91, .5);
+  background:
+    radial-gradient(ellipse at center, transparent 46%, rgba(198, 161, 91, .55) 52%, transparent 60%),
+    radial-gradient(ellipse at center, rgba(198, 161, 91, .30), transparent 72%);
+  box-shadow: 0 26px 50px rgba(0, 0, 0, .65), 0 0 54px rgba(198, 161, 91, .22);
+}
+.capsule-seal {
+  top: -18px;
+  right: 6%;
+  width: 96px;
+  height: 96px;
+  padding: 8px;
+  box-sizing: border-box;
+  text-align: center;
+}
+.capsule-seal span { font-size: 7.5px; letter-spacing: .12em; white-space: nowrap; }
+.capsule-card { margin-top: 14px; transform: translateZ(30px); }
+.capsule-reasons { font-size: 12.5px; line-height: 1.65; }
+
+.audition-console {
+  justify-content: space-between;
+}
+.audition-console label { display: flex; align-items: center; gap: 10px; }
+
+/* ================= 移动端 ================= */
+@media (max-width: 900px) {
+  .stage { --axis: 50%; }
+  .giant-name { left: 50%; font-size: clamp(6rem, 34vw, 10rem); }
+  .stage-info { width: auto; transform: none; }
+  .passport-panel { transform: none; width: auto; max-height: 30dvh; }
+  .figure-wrap { transform: translateX(-50%); }
+  .audition-head { grid-template-columns: 1fr; }
+  .brief-card { transform: none; }
+  .capsule:nth-child(1), .capsule:nth-child(3), .capsule.recommended { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .figure-wrap::after { animation: none; }
+}
