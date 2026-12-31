@@ -320,3 +320,48 @@
 
 /* 终审修复：脚部不渐隐、状态签不压脚 */
 .figure.has-photo .fig-state { display: none; }
+
+/* ===== 真场景底板 + WebGL 前景（概念图差距修复） ===== */
+.stage {
+  --axis: 62%;
+  background:
+    linear-gradient(90deg, rgba(11,11,13,.72) 0%, rgba(11,11,13,.28) 34%, transparent 55%, rgba(11,11,13,.38) 100%),
+    linear-gradient(180deg, rgba(11,11,13,.35), transparent 30%, transparent 72%, rgba(11,11,13,.55)),
+    url("../assets/stage-plate.webp") center / cover no-repeat,
+    var(--black);
+}
+.stage::before, .stage::after, .carpet, .beam, .spotlight, .light-pillars, .halo { display: none; }
+.giant-name { left: 62%; opacity: .5; }
+.figure-wrap { top: 3%; bottom: 23.5%; }
+.levitation-rings, .orbit { display: none; }
+.pedestal { display: none; }
+.angle-read { bottom: 5.2rem; left: 62%; }
+#sceneWebgl {
+  position: absolute; inset: 0; z-index: 4;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+.stage-info {
+  background: linear-gradient(160deg, rgba(20,20,23,.55), rgba(20,20,23,.18));
+  border: 1px solid rgba(198,161,91,.22);
+  border-radius: var(--radius-glass);
+  padding: 1.4rem 1.5rem;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 34px 70px rgba(0,0,0,.5);
+}
+#view-audition {
+  background:
+    linear-gradient(180deg, rgba(11,11,13,.62), rgba(11,11,13,.78) 60%, rgba(11,11,13,.92)),
+    url("../assets/stage-plate.webp") center top / cover no-repeat,
+    var(--black);
+}
+#view-audition::before { display: none; }
+.capsule-glass {
+  border-color: rgba(245,242,236,.45);
+  background: linear-gradient(180deg, rgba(245,242,236,.10), rgba(11,11,13,.25) 70%);
+}
+@media (max-width: 900px) {
+  .stage { --axis: 50%; }
+  .figure-wrap { top: 24%; bottom: calc(var(--bottomnav-h) + var(--safe-bottom) + 11rem); }
+  .stage-info { padding: 1rem 1.1rem; }
+}

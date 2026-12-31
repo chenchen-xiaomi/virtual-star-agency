@@ -11,6 +11,7 @@ import { initRoster } from "./modules/roster.js";
 import { createToast, initNav, initGigs, initSettings, initAiPanels } from "./modules/panels.js";
 import { initAudition } from "./modules/audition.js";
 import { initPassport } from "./modules/passport.js";
+import { initSceneWebGL } from "./modules/scene-webgl.js";
 
 const toast = createToast();
 const client = createApiClient({ getConfig: () => loadConfig() });
@@ -46,6 +47,7 @@ const { needConfig } = initSettings({ toast, client });
 initAiPanels({ state, toast, client, needConfig });
 initGigs({ toast });
 initPassport({ state });
+initSceneWebGL({ stageEl: $("#stage") });
 const audition = initAudition({
   state,
   toast,
