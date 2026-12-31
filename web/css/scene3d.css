@@ -382,3 +382,15 @@
   padding: 0; text-shadow: 0 2px 24px rgba(0,0,0,.85);
 }
 .passport-panel { width: min(248px, 22vw); opacity: .94; }
+
+/* 照片边缘再收 + 左侧文字减密 */
+.figure.has-photo img.fig-photo {
+  -webkit-mask-image: radial-gradient(ellipse 57% 76% at 50% 44%, #000 50%, transparent 93%),
+    linear-gradient(180deg, #000 96%, transparent 100%);
+  mask-image: radial-gradient(ellipse 57% 76% at 50% 44%, #000 50%, transparent 93%),
+    linear-gradient(180deg, #000 96%, transparent 100%);
+}
+.stage-info .persona {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.stage-info .honest { opacity: .55; }

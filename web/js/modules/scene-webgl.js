@@ -39,26 +39,26 @@ function makeOrbitRing(radius, tube, tiltX, tiltZ, opacity) {
   inner.rotation.z = tiltZ;
   outer.add(inner);
 
-  const ring = new THREE.Mesh(new THREE.TorusGeometry(radius, tube, 10, 160), goldMaterial(opacity));
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(radius, tube, 10, 160), new THREE.MeshBasicMaterial({ color: GOLD, transparent: true, opacity: opacity * 0.75, depthWrite: false }));
   const glow = new THREE.Mesh(
     new THREE.TorusGeometry(radius, tube * 3.2, 10, 160),
-    goldMaterial(opacity * 0.14),
+    goldMaterial(opacity * 0.07),
   );
   const arc = new THREE.Mesh(
     new THREE.TorusGeometry(radius, tube * 1.7, 10, 80, Math.PI * 0.55),
-    goldMaterial(Math.min(1, opacity + 0.25)),
+    goldMaterial(opacity * 0.5),
   );
   const satellite = new THREE.Mesh(
-    new THREE.SphereGeometry(tube * 4.2, 16, 16),
+    new THREE.SphereGeometry(tube * 2.6, 16, 16),
     new THREE.MeshBasicMaterial({
-      color: WARM_WHITE, transparent: true, opacity: 0.95,
+      color: WARM_WHITE, transparent: true, opacity: 0.65,
       blending: THREE.AdditiveBlending, depthWrite: false,
     }),
   );
   satellite.position.set(radius, 0, 0);
   const satelliteGlow = new THREE.Mesh(
-    new THREE.SphereGeometry(tube * 9, 16, 16),
-    goldMaterial(0.22),
+    new THREE.SphereGeometry(tube * 5, 16, 16),
+    goldMaterial(0.10),
   );
   satelliteGlow.position.copy(satellite.position);
   inner.add(ring, glow, arc, satellite, satelliteGlow);
@@ -70,7 +70,7 @@ function makeGroundRing(radius, tube, opacity) {
   const group = new THREE.Group();
   const flat = new THREE.Group();
   flat.rotation.x = Math.PI / 2 - 0.32; // 近平放但保留椭圆开口，与底板金环透视一致
-  const ring = new THREE.Mesh(new THREE.TorusGeometry(radius, tube, 10, 160), goldMaterial(opacity));
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(radius, tube, 10, 160), new THREE.MeshBasicMaterial({ color: GOLD, transparent: true, opacity: opacity * 0.75, depthWrite: false }));
   const arc = new THREE.Mesh(
     new THREE.TorusGeometry(radius, tube * 1.8, 10, 90, Math.PI * 0.7),
     goldMaterial(Math.min(1, opacity + 0.3)),
