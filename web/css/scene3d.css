@@ -433,3 +433,12 @@
 .figure img.fig-photo { object-fit: contain; object-position: bottom center; }
 .giant-name { font-size: clamp(5rem, 10.5vw, 12rem); letter-spacing: .16em; }
 .stage-info h1 { display: none; }
+
+/* 核查修复3：蒙版椭圆盖住鞋/巨字字距再拉开 */
+.figure.has-photo img.fig-photo {
+  -webkit-mask-image: radial-gradient(ellipse 62% 88% at 50% 48%, #000 55%, transparent 97%),
+    linear-gradient(180deg, #000 99%, transparent 100%);
+  mask-image: radial-gradient(ellipse 62% 88% at 50% 48%, #000 55%, transparent 97%),
+    linear-gradient(180deg, #000 99%, transparent 100%);
+}
+.giant-name { font-size: clamp(4.6rem, 9.5vw, 11rem); letter-spacing: .34em; }
