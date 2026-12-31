@@ -1,10 +1,10 @@
 {
  "source": "Muse Space xu-ni-ming-xing-jing-ji-ping-tai (local app.db + blobs, read-only)",
- "exportedAt": "2026-12-29",
+ "exportedAt": "2026-12-30",
  "compression": "WebP quality 82, max dimension 1600px (source up to 2048px)",
  "counts": {
-  "portraitsTotal": 49,
-  "rosterPortraits": 48,
+  "portraitsTotal": 101,
+  "rosterPortraits": 100,
   "rosterTotal": 100,
   "examplePortrait": 1,
   "referenceImages": 26,
@@ -12,8 +12,8 @@
   "characterCards": 24,
   "turntableFrames": 10,
   "exampleSheets": 5,
-  "filesTotal": 114,
-  "bytesTotal": 8890998,
+  "filesTotal": 166,
+  "bytesTotal": 14154104,
   "sourceBytesTotal": 26112554
  },
  "failures": [],
@@ -1583,6 +1583,474 @@
    "width": 900,
    "height": 1600,
    "bytes": 52826
+  },
+  {
+   "path": "assets/portraits/star-32.webp",
+   "kind": "portrait",
+   "label": "秦月娥",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 164266
+  },
+  {
+   "path": "assets/portraits/star-33.webp",
+   "kind": "portrait",
+   "label": "顾长夜",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 57342
+  },
+  {
+   "path": "assets/portraits/star-34.webp",
+   "kind": "portrait",
+   "label": "苏曼妮",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 53098
+  },
+  {
+   "path": "assets/portraits/star-35.webp",
+   "kind": "portrait",
+   "label": "沈孤鸿",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 125212
+  },
+  {
+   "path": "assets/portraits/star-39.webp",
+   "kind": "portrait",
+   "label": "王守仁",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 91390
+  },
+  {
+   "path": "assets/portraits/star-40.webp",
+   "kind": "portrait",
+   "label": "周慧珍",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 87204
+  },
+  {
+   "path": "assets/portraits/star-41.webp",
+   "kind": "portrait",
+   "label": "李大山",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 105856
+  },
+  {
+   "path": "assets/portraits/star-42.webp",
+   "kind": "portrait",
+   "label": "吴玉梅",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 49922
+  },
+  {
+   "path": "assets/portraits/star-43.webp",
+   "kind": "portrait",
+   "label": "郑长庚",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 77442
+  },
+  {
+   "path": "assets/portraits/star-46.webp",
+   "kind": "portrait",
+   "label": "花想容",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 132786
+  },
+  {
+   "path": "assets/portraits/star-47.webp",
+   "kind": "portrait",
+   "label": "沈孤城",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 110390
+  },
+  {
+   "path": "assets/portraits/star-48.webp",
+   "kind": "portrait",
+   "label": "苏小蛮",
+   "source": "generated 2026-12-29 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 203562
+  },
+  {
+   "path": "assets/portraits/star-49.webp",
+   "kind": "portrait",
+   "label": "顾长安",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 79408
+  },
+  {
+   "path": "assets/portraits/star-50.webp",
+   "kind": "portrait",
+   "label": "慕容雪",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 75530
+  },
+  {
+   "path": "assets/portraits/star-51.webp",
+   "kind": "portrait",
+   "label": "夜无痕",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 109966
+  },
+  {
+   "path": "assets/portraits/star-52.webp",
+   "kind": "portrait",
+   "label": "林晚照",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 114776
+  },
+  {
+   "path": "assets/portraits/star-53.webp",
+   "kind": "portrait",
+   "label": "云归尘",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 75734
+  },
+  {
+   "path": "assets/portraits/star-56.webp",
+   "kind": "portrait",
+   "label": "林小梅",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 48718
+  },
+  {
+   "path": "assets/portraits/star-57.webp",
+   "kind": "portrait",
+   "label": "陈阿强",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 62954
+  },
+  {
+   "path": "assets/portraits/star-58.webp",
+   "kind": "portrait",
+   "label": "周玉兰",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 42748
+  },
+  {
+   "path": "assets/portraits/star-59.webp",
+   "kind": "portrait",
+   "label": "沈敬之",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 55196
+  },
+  {
+   "path": "assets/portraits/star-60.webp",
+   "kind": "portrait",
+   "label": "田春花",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 56780
+  },
+  {
+   "path": "assets/portraits/star-61.webp",
+   "kind": "portrait",
+   "label": "高志远",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 49658
+  },
+  {
+   "path": "assets/portraits/star-65.webp",
+   "kind": "portrait",
+   "label": "陆天骐",
+   "source": "generated 2026-12-30 (proactivity afternoon batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 56000
+  },
+  {
+   "path": "assets/portraits/star-66.webp",
+   "kind": "portrait",
+   "label": "苏清妍",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 110036
+  },
+  {
+   "path": "assets/portraits/star-67.webp",
+   "kind": "portrait",
+   "label": "韩子墨",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 93678
+  },
+  {
+   "path": "assets/portraits/star-68.webp",
+   "kind": "portrait",
+   "label": "田蜜蜜",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 88960
+  },
+  {
+   "path": "assets/portraits/star-69.webp",
+   "kind": "portrait",
+   "label": "江一帆",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 99862
+  },
+  {
+   "path": "assets/portraits/star-70.webp",
+   "kind": "portrait",
+   "label": "林晚晴",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 137566
+  },
+  {
+   "path": "assets/portraits/star-71.webp",
+   "kind": "portrait",
+   "label": "秦朗月",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 101676
+  },
+  {
+   "path": "assets/portraits/star-74.webp",
+   "kind": "portrait",
+   "label": "绮罗",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 138744
+  },
+  {
+   "path": "assets/portraits/star-75.webp",
+   "kind": "portrait",
+   "label": "莫子昂",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 106734
+  },
+  {
+   "path": "assets/portraits/star-76.webp",
+   "kind": "portrait",
+   "label": "安若素",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 58356
+  },
+  {
+   "path": "assets/portraits/star-77.webp",
+   "kind": "portrait",
+   "label": "夏野",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 92604
+  },
+  {
+   "path": "assets/portraits/star-78.webp",
+   "kind": "portrait",
+   "label": "沈亦舟",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 111274
+  },
+  {
+   "path": "assets/portraits/star-79.webp",
+   "kind": "portrait",
+   "label": "洛可可",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 155358
+  },
+  {
+   "path": "assets/portraits/star-82.webp",
+   "kind": "portrait",
+   "label": "桃夭夭",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 125442
+  },
+  {
+   "path": "assets/portraits/star-83.webp",
+   "kind": "portrait",
+   "label": "江枫渔",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 109840
+  },
+  {
+   "path": "assets/portraits/star-84.webp",
+   "kind": "portrait",
+   "label": "苏幕遮",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 137182
+  },
+  {
+   "path": "assets/portraits/star-85.webp",
+   "kind": "portrait",
+   "label": "林小野",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 112290
+  },
+  {
+   "path": "assets/portraits/star-86.webp",
+   "kind": "portrait",
+   "label": "白露未晞",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 130712
+  },
+  {
+   "path": "assets/portraits/star-87.webp",
+   "kind": "portrait",
+   "label": "高天阔",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 84522
+  },
+  {
+   "path": "assets/portraits/star-90.webp",
+   "kind": "portrait",
+   "label": "苏小美",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 107298
+  },
+  {
+   "path": "assets/portraits/star-91.webp",
+   "kind": "portrait",
+   "label": "王铁嘴",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 123538
+  },
+  {
+   "path": "assets/portraits/star-92.webp",
+   "kind": "portrait",
+   "label": "林小渔",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 177282
+  },
+  {
+   "path": "assets/portraits/star-93.webp",
+   "kind": "portrait",
+   "label": "赵小刀",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 78208
+  },
+  {
+   "path": "assets/portraits/star-94.webp",
+   "kind": "portrait",
+   "label": "陈小满",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 96434
+  },
+  {
+   "path": "assets/portraits/star-97.webp",
+   "kind": "portrait",
+   "label": "樱小满",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 122956
+  },
+  {
+   "path": "assets/portraits/star-98.webp",
+   "kind": "portrait",
+   "label": "雷啸天",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 127524
+  },
+  {
+   "path": "assets/portraits/star-99.webp",
+   "kind": "portrait",
+   "label": "月见里",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 162822
+  },
+  {
+   "path": "assets/portraits/star-100.webp",
+   "kind": "portrait",
+   "label": "风间澈",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 74640
+  },
+  {
+   "path": "assets/portraits/star-101.webp",
+   "kind": "portrait",
+   "label": "糖小豆",
+   "source": "generated 2026-12-30 (proactivity evening batch)",
+   "width": 900,
+   "height": 1600,
+   "bytes": 111630
   }
  ]
 }
