@@ -447,3 +447,8 @@
 .stage { --axis: 56%; }
 .giant-name { left: 47%; }
 .angle-read { left: 56%; }
+
+/* 核查修复5：人物回中心，巨字缩小拉开字距三字全露 */
+.stage { --axis: 52%; }
+.giant-name { left: 50%; font-size: clamp(4rem, 8vw, 9.5rem); letter-spacing: .52em; text-indent: .52em; }
+.angle-read { left: 52%; }
