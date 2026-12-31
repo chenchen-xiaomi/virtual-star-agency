@@ -26,14 +26,14 @@ test("缺定妆照与权利时完整度下降并列出缺项", () => {
 
 test("试镜适配分：赛道+关键词+定妆+授权真实计分", () => {
   const { score, reasons } = scoreCandidate(full, { scene: "广告代言", keywords: ["清冷"] });
-  assert.equal(score, 40 + 15 + 20 + 10);
+  assert.equal(score, 38 + 12 + 18 + 10 + 10);
   assert.ok(reasons.length >= 3);
 });
 
 test("不匹配明星分数低且不超过 100", () => {
   const other = { ...full, tracks: ["年代剧"], role: "年代剧配角", portrait: "", licenseStatus: "待确认" };
   const { score } = scoreCandidate(other, { scene: "广告代言", keywords: ["清冷", "高级", "大气", "甜美"] });
-  assert.ok(score <= 30);
+  assert.ok(score <= 35);
 });
 
 test("pickCandidates 返回 3 位且按分数降序", () => {

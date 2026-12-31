@@ -46,7 +46,7 @@
 .giant-name {
   left: 55%;
   top: 40%;
-  font-size: clamp(9rem, 27vw, 26rem);
+  font-size: clamp(8rem, 22vw, 21rem);
   color: rgba(245, 242, 236, .075);
   -webkit-text-stroke: 1px rgba(198, 161, 91, .38);
   opacity: 1;
@@ -68,7 +68,7 @@
 .figure-wrap {
   z-index: 3;
   top: 1.2%;
-  bottom: 5.6rem;
+  bottom: 7.4rem;
   transform: translateX(-50%) translateZ(70px)
     rotateY(calc(var(--mx) * 4.5deg)) rotateX(calc(var(--my) * -2.5deg));
   transform-style: preserve-3d;
@@ -82,7 +82,7 @@
   z-index: 5;
   pointer-events: none;
   border-radius: 50%;
-  border: 1px solid rgba(198, 161, 91, .55);
+  border: 2px solid rgba(198, 161, 91, .75);
   box-shadow: 0 0 26px rgba(198, 161, 91, .28), inset 0 0 26px rgba(198, 161, 91, .12);
   transform: translate(-50%, -50%) rotateX(74deg) rotateZ(-4deg) translateZ(30px);
   mask-image: linear-gradient(180deg, transparent 42%, #000 58%);
@@ -117,11 +117,11 @@
   object-position: center 12%;
   /* 四边羽化：照片融入影棚，不再是矩形相框；脚部渐隐落入光池 */
   -webkit-mask-image:
-    radial-gradient(ellipse 74% 66% at 50% 40%, #000 56%, transparent 97%),
+    radial-gradient(ellipse 66% 62% at 50% 40%, #000 46%, transparent 94%),
     linear-gradient(180deg, #000 82%, transparent 99%);
   -webkit-mask-composite: source-in;
   mask-image:
-    radial-gradient(ellipse 74% 66% at 50% 40%, #000 56%, transparent 97%),
+    radial-gradient(ellipse 66% 62% at 50% 40%, #000 46%, transparent 94%),
     linear-gradient(180deg, #000 82%, transparent 99%);
   mask-composite: intersect;
   filter: drop-shadow(0 34px 44px rgba(0, 0, 0, .55));
@@ -162,7 +162,8 @@
 .stage-info {
   z-index: 6;
   width: min(350px, 30vw);
-  transform: translateZ(120px) translate3d(calc(var(--mx) * 10px), calc(var(--my) * 6px), 0);
+  left: clamp(2.6rem, 5.5vw, 5.5rem);
+  transform: translateZ(46px) translate3d(calc(var(--mx) * 8px), calc(var(--my) * 5px), 0);
 }
 .stage-info h1 { font-size: clamp(3.4rem, 6.4vw, 5.6rem); }
 .stage-info h1 .seal {
@@ -176,10 +177,11 @@
 .passport-panel {
   z-index: 6;
   top: 4.5%;
-  width: min(288px, 25vw);
+  right: clamp(2.6rem, 4.5vw, 4.5rem);
+  width: min(262px, 23vw);
   max-height: calc(100% - 8.2rem);
   gap: .55rem;
-  transform: translateZ(150px) translate3d(calc(var(--mx) * 16px), calc(var(--my) * 9px), 0);
+  transform: translateZ(54px) translate3d(calc(var(--mx) * 12px), calc(var(--my) * 7px), 0);
 }
 .pp-card { padding: .8rem 1rem; }
 .pp-name { font-size: 1.55rem; }
@@ -299,3 +301,7 @@
 @media (prefers-reduced-motion: reduce) {
   .figure-wrap::after { animation: none; }
 }
+
+/* 复审修复：卡片底沿对齐 */
+.audition-stage { align-items: stretch; }
+.capsule-card { flex: 1; width: 100%; box-sizing: border-box; }

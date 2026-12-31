@@ -3,6 +3,7 @@
 // 绝不编造粉丝数、报价或一致性分数；报价一律「待经纪确认」。
 
 import { $, escapeHtml } from "./utils.js";
+import { assetCompleteness } from "./passport.js";
 
 export const CASTINGS_KEY = "vsa-castings";
 
@@ -25,8 +26,8 @@ const DEFAULT_BRIEF = {
 
 /**
  * 真实可解释评分（纯函数）。
- * 赛道匹配 +40；气质/人设/tagline 命中关键词每个 +15（上限 30）；
- * 有定妆照 +20；licenseStatus=可授权 +10。满分 100。
+ * 赛道匹配 +38；气质/人设/tagline 命中关键词每个 +12（上限 24）；
+ * 有定妆照 +18；licenseStatus=可授权 +10；资产完整度按比例最高 +10。满分 100。
  */
 export function scoreCandidate(star, brief = {}) {
   const scene = String(brief.scene || "").trim();
@@ -41,8 +42,8 @@ export function scoreCandidate(star, brief = {}) {
     const trackHit = tracks.find((t) => aliases.some((a) => String(t).includes(a) || a.includes(String(t))));
     const roleHit = aliases.find((a) => role.includes(a));
     if (trackHit || roleHit) {
-      score += 40;
-      reasons.push(trackHit ? `赛道匹配：档案赛道含「${trackHit}」（+40）` : `角色匹配：定位含「${scene}」（+40）`);
+      score += 38;
+      reasons.push(trackHit ? `赛道匹配：档案赛道含「${trackHit}」（+38）` : `角色匹配：定位含「${scene}」（+38）`);
     } else {
       reasons.push(`赛道未直接匹配「${scene}」（+0）`);
     }
@@ -56,21 +57,21 @@ export function scoreCandidate(star, brief = {}) {
   let keywordScore = 0;
   for (const keyword of keywords) {
     if (!haystack.includes(keyword)) continue;
-    if (keywordScore < 30) {
-      keywordScore += 15;
-      reasons.push(`气质/人设命中关键词「${keyword}」（+15）`);
+    if (keywordScore < 24) {
+      keywordScore += 12;
+      reasons.push(`气质/人设命中关键词「${keyword}」（+12）`);
     } else {
-      reasons.push(`气质/人设命中关键词「${keyword}」（关键词分已达上限 30）`);
+      reasons.push(`气质/人设命中关键词「${keyword}」（关键词分已达上限 24）`);
     }
   }
-  score += Math.min(keywordScore, 30);
+  score += Math.min(keywordScore, 24);
   if (keywords.length && keywordScore === 0) {
     reasons.push("气质/人设未命中 brief 关键词（+0）");
   }
 
   if (star?.portrait) {
-    score += 20;
-    reasons.push("已有定妆照，可直接上镜比对（+20）");
+    score += 18;
+    reasons.push("已有定妆照，可直接上镜比对（+18）");
   } else {
     reasons.push("尚无定妆照，待定妆（+0）");
   }
@@ -81,6 +82,11 @@ export function scoreCandidate(star, brief = {}) {
   } else {
     reasons.push(`授权状态：${star?.licenseStatus || "未标注"}（+0）`);
   }
+
+  const completeness = assetCompleteness(star).percent;
+  const completenessScore = Math.round(completeness / 10);
+  score += completenessScore;
+  reasons.push(`资产完整度 ${completeness}%（+${completenessScore}）`);
 
   return { score: Math.max(0, Math.min(100, score)), reasons };
 }
