@@ -135,7 +135,7 @@ export function initStage({ state, toast, onHotspot, onApplyLook }) {
 
     $("#starName").textContent = view.name;
     const giant = $("#giantName");
-    if (giant) giant.textContent = view.name;
+    if (giant) giant.textContent = view.name.replace(/[（(].*$/, "");
     renderPassport(star, state);
     $("#starSeal").textContent = dressed ? "已定妆" : "待定妆";
     $("#figureInitial").textContent = view.name[0] || "星";

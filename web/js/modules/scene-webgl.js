@@ -280,7 +280,7 @@ export function initSceneWebGL({ stageEl } = {}) {
       if (positions[i * 3 + 1] > 0.52) positions[i * 3 + 1] = -0.52;
     }
     dust.geometry.attributes.position.needsUpdate = true;
-    dust.material.opacity = 0.62 + Math.sin(t * 1.7) * 0.16;
+    dust.material.opacity = 0.34 + Math.sin(t * 1.7) * 0.10;
 
     // 鼠标视差：相机平移（不 lookAt 原点，保持视线平行，前景层随鼠标同向漂移，
     // 与 CSS 前景层 --mx/--my 正向位移一致）
