@@ -6032,5 +6032,1221 @@
    "singing": "可唱江湖风歌曲",
    "timbre": "清朗洒脱，带笑意"
   }
+ },
+ {
+  "id": 158,
+  "name": "顾清晏",
+  "tagline": "白大褂下藏着一颗滚烫的心",
+  "tracks": [
+   "都市短剧"
+  ],
+  "scene": "都市短剧",
+  "style": "禁欲医生",
+  "role": "外科医生 / 冷面男主",
+  "ageFeel": "31岁感",
+  "dna": {
+   "faceShape": "清瘦棱角脸",
+   "features": "金丝眼镜、深邃眉眼、薄唇",
+   "signature": "金丝眼镜+白大褂",
+   "palette": "白/黑/冷灰",
+   "temperament": "清冷禁欲、克制疏离"
+  },
+  "voice": {
+   "timbre": "低沉清冷",
+   "singing": "不唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "外冷内热、专业果决",
+   "catchphrase": "手术台上，没有如果。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-158.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 159,
+  "name": "唐果果",
+  "tagline": "快乐会传染，她是源头",
+  "tracks": [
+   "都市短剧"
+  ],
+  "scene": "都市短剧",
+  "style": "元气少女",
+  "role": "元气女主 / 甜妹担当",
+  "ageFeel": "22岁感",
+  "dna": {
+   "faceShape": "圆润鹅蛋脸",
+   "features": "双马尾、酒窝、大眼睛",
+   "signature": "双马尾+粉色卫衣",
+   "palette": "粉/白/浅紫",
+   "temperament": "元气活泼、甜而不腻"
+  },
+  "voice": {
+   "timbre": "清甜元气",
+   "singing": "流行甜歌",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "开朗直球、治愈系",
+   "catchphrase": "不开心？吃颗糖就好啦！",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-159.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 160,
+  "name": "傅斯年",
+  "tagline": "他笑的时候，最好小心",
+  "tracks": [
+   "都市短剧"
+  ],
+  "scene": "都市短剧",
+  "style": "腹黑总裁",
+  "role": "霸总 / 腹黑男主",
+  "ageFeel": "34岁感",
+  "dna": {
+   "faceShape": "刀削轮廓脸",
+   "features": "阴鸷眼神、背头、薄唇",
+   "signature": "黑三件套+压迫感站姿",
+   "palette": "黑/深灰/金",
+   "temperament": "腹黑强势、掌控欲"
+  },
+  "voice": {
+   "timbre": "低沉磁性",
+   "singing": "不唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "城府深、占有欲强",
+   "catchphrase": "我想要的，从来不会失手。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-160.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 161,
+  "name": "江小渔",
+  "tagline": "人间烟火气，最抚凡人心",
+  "tracks": [
+   "都市短剧"
+  ],
+  "scene": "都市短剧",
+  "style": "市井烟火",
+  "role": "邻家女主 / 小店老板娘",
+  "ageFeel": "26岁感",
+  "dna": {
+   "faceShape": "柔和圆脸",
+   "features": "丸子头、亲切笑眼",
+   "signature": "围裙+丸子头",
+   "palette": "米色/牛仔蓝/暖棕",
+   "temperament": "温暖亲切、接地气"
+  },
+  "voice": {
+   "timbre": "温软亲切",
+   "singing": "轻哼民谣",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "热心肠、乐观能干",
+   "catchphrase": "先吃饭，天大的事吃完再说。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-161.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 162,
+  "name": "萧无极",
+  "tagline": "正邪之间，他自成一派",
+  "tracks": [
+   "古装仙侠"
+  ],
+  "scene": "古装仙侠",
+  "style": "魔教教主",
+  "role": "魔教教主 / 邪魅反派男主",
+  "ageFeel": "32岁感",
+  "dna": {
+   "faceShape": "妖异俊美脸",
+   "features": "长发披散、邪魅笑意、红黑长袍",
+   "signature": "红黑金纹长袍",
+   "palette": "红/黑/暗金",
+   "temperament": "邪魅狂狷、亦正亦邪"
+  },
+  "voice": {
+   "timbre": "慵懒危险",
+   "singing": "古风低吟",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "随心所欲、护短",
+   "catchphrase": "这江湖的规矩，我说了算。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-162.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 163,
+  "name": "云想衣",
+  "tagline": "云想衣裳花想容",
+  "tracks": [
+   "古装仙侠"
+  ],
+  "scene": "古装仙侠",
+  "style": "宫廷贵妃",
+  "role": "贵妃 / 宫斗女主",
+  "ageFeel": "27岁感",
+  "dna": {
+   "faceShape": "雍容鹅蛋脸",
+   "features": "步摇、华丽宫装、端庄仪态",
+   "signature": "金步摇+牡丹宫装",
+   "palette": "牡丹粉/金/胭脂",
+   "temperament": "雍容华贵、端庄大气"
+  },
+  "voice": {
+   "timbre": "温婉贵气",
+   "singing": "宫廷雅乐",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "外柔内刚、步步为营",
+   "catchphrase": "本宫想要的，从不靠运气。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-163.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 164,
+  "name": "沈青崖",
+  "tagline": "提笔安天下，仗剑走天涯",
+  "tracks": [
+   "古装仙侠"
+  ],
+  "scene": "古装仙侠",
+  "style": "书生剑客",
+  "role": "书生剑客 / 儒侠男主",
+  "ageFeel": "25岁感",
+  "dna": {
+   "faceShape": "清俊书生脸",
+   "features": "玉簪束发、青衫、书卷与剑",
+   "signature": "青衫+长剑+书卷",
+   "palette": "青/月白/墨",
+   "temperament": "儒雅温润、侠骨柔情"
+  },
+  "voice": {
+   "timbre": "清朗温润",
+   "singing": "古风吟唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "知书达理、心怀天下",
+   "catchphrase": "读万卷书，也行万里路。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-164.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 165,
+  "name": "阿蛮",
+  "tagline": "银铃声起，蛊惑人心",
+  "tracks": [
+   "古装仙侠"
+  ],
+  "scene": "古装仙侠",
+  "style": "苗疆少女",
+  "role": "苗疆圣女 / 灵动女主",
+  "ageFeel": "21岁感",
+  "dna": {
+   "faceShape": "灵秀小脸",
+   "features": "银冠银饰、苗绣盛装、长辫",
+   "signature": "银冠+苗绣盛装",
+   "palette": "靛蓝/银/玫红",
+   "temperament": "灵动野性、明媚直率"
+  },
+  "voice": {
+   "timbre": "清亮灵动",
+   "singing": "苗歌小调",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "敢爱敢恨、古灵精怪",
+   "catchphrase": "我们苗疆的姑娘，喜欢就抢！",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-165.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 166,
+  "name": "高大山",
+  "tagline": "井下三百米，扛得起一座山",
+  "tracks": [
+   "年代乡村"
+  ],
+  "scene": "年代乡村",
+  "style": "矿工硬汉",
+  "role": "矿工班长",
+  "ageFeel": "36岁",
+  "dna": {
+   "faceShape": "方脸",
+   "features": "浓眉、胡茬、目光坚毅",
+   "signature": "黄色安全帽",
+   "palette": "工装蓝、煤灰黑",
+   "temperament": "粗犷硬朗"
+  },
+  "voice": {
+   "timbre": "粗粝低沉",
+   "singing": "山歌式吼唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "耿直仗义、护短",
+   "catchphrase": "下井的事，我说了算。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-166.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 167,
+  "name": "春妮子",
+  "tagline": "一针一线，绣出江南春",
+  "tracks": [
+   "年代乡村"
+  ],
+  "scene": "年代乡村",
+  "style": "绣娘",
+  "role": "苏绣传人",
+  "ageFeel": "23岁",
+  "dna": {
+   "faceShape": "鹅蛋脸",
+   "features": "柳叶眉、温婉含笑",
+   "signature": "刺绣绷与改良旗袍",
+   "palette": "水绿、月白",
+   "temperament": "温婉细腻"
+  },
+  "voice": {
+   "timbre": "轻柔吴侬",
+   "singing": "江南小调",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "安静专注、心灵手巧",
+   "catchphrase": "慢工，才出细活。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-167.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 168,
+  "name": "罗铁柱",
+  "tagline": "退伍不褪色，站如一棵松",
+  "tracks": [
+   "年代乡村"
+  ],
+  "scene": "年代乡村",
+  "style": "退伍军人",
+  "role": "退伍军人/村治保主任",
+  "ageFeel": "33岁",
+  "dna": {
+   "faceShape": "国字脸",
+   "features": "寸头、眉眼刚正",
+   "signature": "军绿衬衫",
+   "palette": "军绿、卡其",
+   "temperament": "挺拔正气"
+  },
+  "voice": {
+   "timbre": "洪亮有力",
+   "singing": "军歌合唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "纪律严明、热心肠",
+   "catchphrase": "有事，找我。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-168.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 169,
+  "name": "吴小凤",
+  "tagline": "大山里的粉笔灰，点亮一盏灯",
+  "tracks": [
+   "年代乡村"
+  ],
+  "scene": "年代乡村",
+  "style": "乡村教师",
+  "role": "乡村小学教师",
+  "ageFeel": "27岁",
+  "dna": {
+   "faceShape": "清秀瓜子脸",
+   "features": "麻花辫、眼神清亮",
+   "signature": "抱课本与白衬衫",
+   "palette": "白、浅蓝",
+   "temperament": "清秀坚韧"
+  },
+  "voice": {
+   "timbre": "温和清晰",
+   "singing": "儿歌领唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "耐心温柔、理想主义",
+   "catchphrase": "孩子们，翻开课本。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-169.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 170,
+  "name": "凌霄",
+  "tagline": "方向盘在手，格局在胸",
+  "tracks": [
+   "广告代言"
+  ],
+  "scene": "广告代言",
+  "style": "汽车精英",
+  "role": "汽车品牌代言人",
+  "ageFeel": "33岁",
+  "dna": {
+   "faceShape": "棱角分明",
+   "features": "剑眉、自信微笑",
+   "signature": "深蓝西装靠豪车",
+   "palette": "深蓝、银灰",
+   "temperament": "自信精英"
+  },
+  "voice": {
+   "timbre": "磁性沉稳",
+   "singing": "不擅长",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "果决、自律",
+   "catchphrase": "好车，配好路。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-170.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 171,
+  "name": "米娅",
+  "tagline": "一支口红，点亮整个镜头",
+  "tracks": [
+   "广告代言"
+  ],
+  "scene": "广告代言",
+  "style": "美妆博主",
+  "role": "美妆博主/带货达人",
+  "ageFeel": "25岁",
+  "dna": {
+   "faceShape": "精致小脸",
+   "features": "大眼睛、明艳妆容",
+   "signature": "手持口红",
+   "palette": "玫瑰红、奶油白",
+   "temperament": "明艳精致"
+  },
+  "voice": {
+   "timbre": "甜美有感染力",
+   "singing": "流行翻唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "活泼专业、种草体质",
+   "catchphrase": "这个色号，闭眼入。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-171.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 172,
+  "name": "陆大厨",
+  "tagline": "灶台边的烟火气，最抚凡人心",
+  "tracks": [
+   "广告代言"
+  ],
+  "scene": "广告代言",
+  "style": "食品大厨",
+  "role": "食品品牌代言大厨",
+  "ageFeel": "40岁",
+  "dna": {
+   "faceShape": "圆脸",
+   "features": "憨厚笑容、微胖",
+   "signature": "厨师服抱食材",
+   "palette": "厨师白、暖橙",
+   "temperament": "憨厚亲和"
+  },
+  "voice": {
+   "timbre": "浑厚爽朗",
+   "singing": "民歌哼唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "实在、爱分享",
+   "catchphrase": "食材好，菜就成功一半。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-172.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 173,
+  "name": "苏小暖",
+  "tagline": "把日子过成抱枕一样软",
+  "tracks": [
+   "广告代言"
+  ],
+  "scene": "广告代言",
+  "style": "家居温馨",
+  "role": "家居品牌代言人",
+  "ageFeel": "26岁",
+  "dna": {
+   "faceShape": "圆润鹅蛋脸",
+   "features": "酒窝、治愈笑容",
+   "signature": "居家针织抱抱枕",
+   "palette": "奶油米、燕麦色",
+   "temperament": "治愈温馨"
+  },
+  "voice": {
+   "timbre": "软糯亲和",
+   "singing": "轻哼摇篮曲",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "慢生活、细腻",
+   "catchphrase": "家，就是要暖暖的。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-173.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 174,
+  "name": "白可可",
+  "tagline": "把甜美穿成一种态度",
+  "tracks": [
+   "时尚秀场"
+  ],
+  "scene": "时尚秀场",
+  "style": "甜美洛丽塔",
+  "role": "洛丽塔洋装模特",
+  "ageFeel": "23岁",
+  "dna": {
+   "faceShape": "圆润鹅蛋脸",
+   "features": "大眼睛、粉色腮红、蕾丝头饰",
+   "signature": "粉色蕾丝洛丽塔洋装",
+   "palette": "粉白、奶油",
+   "temperament": "甜美梦幻"
+  },
+  "voice": {
+   "timbre": "软糯甜嗓",
+   "singing": "甜美流行",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "软萌治愈、仪式感强",
+   "catchphrase": "今天也要甜甜的哦",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-174.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 175,
+  "name": "顾一白",
+  "tagline": "干净得像一阵风",
+  "tracks": [
+   "时尚秀场"
+  ],
+  "scene": "时尚秀场",
+  "style": "日系少年",
+  "role": "日系少年感模特",
+  "ageFeel": "22岁",
+  "dna": {
+   "faceShape": "清瘦瓜子脸",
+   "features": "微卷碎发、清爽眉眼",
+   "signature": "宽松白衬衫",
+   "palette": "白、浅灰",
+   "temperament": "清爽干净"
+  },
+  "voice": {
+   "timbre": "清澈少年音",
+   "singing": "日系清新",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "安静随和、少年气",
+   "catchphrase": "随便穿穿就好",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-175.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 176,
+  "name": "赫连雪",
+  "tagline": "冷艳到结冰",
+  "tracks": [
+   "时尚秀场"
+  ],
+  "scene": "时尚秀场",
+  "style": "冰雪女王",
+  "role": "高定礼服模特",
+  "ageFeel": "28岁",
+  "dna": {
+   "faceShape": "立体小脸",
+   "features": "银白长发、冰蓝眼妆",
+   "signature": "银白冰雪礼服",
+   "palette": "银白、冰蓝",
+   "temperament": "冷艳高贵"
+  },
+  "voice": {
+   "timbre": "清冷御姐音",
+   "singing": "空灵高音",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "疏离克制、女王气场",
+   "catchphrase": "别靠太近，会冻伤",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-176.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 177,
+  "name": "麦克",
+  "tagline": "街头就是我的秀场",
+  "tracks": [
+   "时尚秀场"
+  ],
+  "scene": "时尚秀场",
+  "style": "嘻哈街头",
+  "role": "街头潮流模特",
+  "ageFeel": "25岁",
+  "dna": {
+   "faceShape": "硬朗方脸",
+   "features": "反戴棒球帽、金链",
+   "signature": "金链配宽松街头装",
+   "palette": "黑、金",
+   "temperament": "痞帅张扬"
+  },
+  "voice": {
+   "timbre": "低沉磁性",
+   "singing": "嘻哈说唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "外放自信、街头感",
+   "catchphrase": "这条街我说了算",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-177.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 178,
+  "name": "林小鹿",
+  "tagline": "一首歌的时间治愈你",
+  "tracks": [
+   "音乐舞台"
+  ],
+  "scene": "音乐舞台",
+  "style": "清新民谣",
+  "role": "民谣歌手",
+  "ageFeel": "23岁",
+  "dna": {
+   "faceShape": "清秀鹅蛋脸",
+   "features": "长卷发、碎花裙、抱尤克里里",
+   "signature": "尤克里里配碎花裙",
+   "palette": "米白、浅绿",
+   "temperament": "清新治愈"
+  },
+  "voice": {
+   "timbre": "清甜嗓音",
+   "singing": "清新民谣",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "温柔内向、文艺",
+   "catchphrase": "慢慢唱，慢慢听",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-178.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 179,
+  "name": "夜行者",
+  "tagline": "夜晚由我掌控节拍",
+  "tracks": [
+   "音乐舞台"
+  ],
+  "scene": "音乐舞台",
+  "style": "电子DJ",
+  "role": "电子音乐DJ",
+  "ageFeel": "27岁",
+  "dna": {
+   "faceShape": "棱角分明",
+   "features": "耳机挂颈、机能外套",
+   "signature": "耳机配机能风外套",
+   "palette": "黑、荧光",
+   "temperament": "酷炫夜店"
+  },
+  "voice": {
+   "timbre": "低沉电音嗓",
+   "singing": "电子舞曲",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "夜型人、节奏感强",
+   "catchphrase": "把手举起来",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-179.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 180,
+  "name": "秦腔腔",
+  "tagline": "老戏新唱，国潮当道",
+  "tracks": [
+   "音乐舞台"
+  ],
+  "scene": "音乐舞台",
+  "style": "戏曲新唱",
+  "role": "戏曲融合歌手",
+  "ageFeel": "26岁",
+  "dna": {
+   "faceShape": "古典鹅蛋脸",
+   "features": "改良戏服、水袖、戏曲头面",
+   "signature": "水袖改良戏服",
+   "palette": "黑金、月白",
+   "temperament": "国潮雅致"
+  },
+  "voice": {
+   "timbre": "戏腔婉转",
+   "singing": "戏曲新唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "古典新潮、文化自信",
+   "catchphrase": "一开口，便是江湖",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-180.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 181,
+  "name": "阿杰",
+  "tagline": "用韵脚说真话",
+  "tracks": [
+   "音乐舞台"
+  ],
+  "scene": "音乐舞台",
+  "style": "说唱歌手",
+  "role": "说唱歌手",
+  "ageFeel": "24岁",
+  "dna": {
+   "faceShape": "瘦削长脸",
+   "features": "脏辫、墨镜、说唱手势",
+   "signature": "脏辫配墨镜",
+   "palette": "黑、银",
+   "temperament": "锋利真实"
+  },
+  "voice": {
+   "timbre": "沙哑爆发力",
+   "singing": "中文说唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "直率叛逆、表达欲强",
+   "catchphrase": "听好了，这才是真实",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-181.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 182,
+  "name": "王大嘴",
+  "tagline": "一口下去，快乐翻倍",
+  "tracks": [
+   "直播带货"
+  ],
+  "scene": "直播带货",
+  "style": "零食吃播",
+  "role": "零食吃播主播",
+  "ageFeel": "30岁感",
+  "dna": {
+   "faceShape": "圆脸",
+   "features": "圆脸大嘴、笑眼、食欲感拉满",
+   "signature": "怀抱零食大礼包",
+   "palette": "暖橙、奶油白",
+   "temperament": "夸张热闹、感染力强"
+  },
+  "voice": {
+   "timbre": "洪亮夸张",
+   "singing": "不擅长",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "夸张搞笑、热心肠",
+   "catchphrase": "家人们这一口绝了！",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-182.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 183,
+  "name": "李小渔",
+  "tagline": "海边长大的爽利姑娘",
+  "tracks": [
+   "直播带货"
+  ],
+  "scene": "直播带货",
+  "style": "海鲜渔娘",
+  "role": "海鲜带货主播",
+  "ageFeel": "28岁感",
+  "dna": {
+   "faceShape": "鹅蛋脸",
+   "features": "高马尾、防水围裙、爽利笑容",
+   "signature": "抱海鲜筐",
+   "palette": "海蓝、围裙黄",
+   "temperament": "爽利鲜活、接地气"
+  },
+  "voice": {
+   "timbre": "清脆爽利",
+   "singing": "不擅长",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "爽快利落、实在",
+   "catchphrase": "今早刚上岸的，新鲜看得见！",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-183.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 184,
+  "name": "张教授",
+  "tagline": "把好书讲成故事的人",
+  "tracks": [
+   "直播带货"
+  ],
+  "scene": "直播带货",
+  "style": "知识带货",
+  "role": "知识带货主播",
+  "ageFeel": "45岁感",
+  "dna": {
+   "faceShape": "方脸",
+   "features": "眼镜、书卷气、儒雅",
+   "signature": "手持书籍",
+   "palette": "深蓝、米白",
+   "temperament": "儒雅博学、沉稳"
+  },
+  "voice": {
+   "timbre": "温和磁性",
+   "singing": "不擅长",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "博学儒雅、耐心",
+   "catchphrase": "这本书，值得慢慢读。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-184.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 185,
+  "name": "刘一刀",
+  "tagline": "一把好刀，半个厨房",
+  "tracks": [
+   "直播带货"
+  ],
+  "scene": "直播带货",
+  "style": "厨具达人",
+  "role": "厨具带货主播",
+  "ageFeel": "35岁感",
+  "dna": {
+   "faceShape": "国字脸",
+   "features": "围裙、利落短发、专注眼神",
+   "signature": "刀具套装",
+   "palette": "深灰、木色",
+   "temperament": "利落专业、烟火气"
+  },
+  "voice": {
+   "timbre": "干脆利落",
+   "singing": "不擅长",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "利落专业、爱钻研",
+   "catchphrase": "刀快不快，一试便知。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-185.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 186,
+  "name": "星野",
+  "tagline": "星辰大海，听我号令",
+  "tracks": [
+   "游戏IP"
+  ],
+  "scene": "游戏IP",
+  "style": "星际指挥官",
+  "role": "星际舰队指挥官",
+  "ageFeel": "27岁感",
+  "dna": {
+   "faceShape": "英气鹅蛋脸",
+   "features": "未来军装、束发、英气眼神",
+   "signature": "星际徽章",
+   "palette": "深空蓝、银",
+   "temperament": "英气果决、星际感"
+  },
+  "voice": {
+   "timbre": "清亮有力",
+   "singing": "不擅长",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "果决冷静、有担当",
+   "catchphrase": "全舰听令，出发！",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-186.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 187,
+  "name": "石头人",
+  "tagline": "有我在，防线不破",
+  "tracks": [
+   "游戏IP"
+  ],
+  "scene": "游戏IP",
+  "style": "坦克壮汉",
+  "role": "重装坦克战士",
+  "ageFeel": "35岁感",
+  "dna": {
+   "faceShape": "方脸",
+   "features": "魁梧身材、重甲、憨厚笑容",
+   "signature": "厚重盾甲",
+   "palette": "石青、铁灰",
+   "temperament": "憨厚可靠、力量感"
+  },
+  "voice": {
+   "timbre": "浑厚低沉",
+   "singing": "不擅长",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "憨厚可靠、重情义",
+   "catchphrase": "躲我身后，交给我！",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-187.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 188,
+  "name": "蝶小舞",
+  "tagline": "一舞蝶起，法随心动",
+  "tracks": [
+   "游戏IP"
+  ],
+  "scene": "游戏IP",
+  "style": "舞娘法师",
+  "role": "蝶舞法师",
+  "ageFeel": "23岁感",
+  "dna": {
+   "faceShape": "瓜子脸",
+   "features": "舞裙、蝴蝶发饰、灵动身姿",
+   "signature": "蝴蝶元素",
+   "palette": "粉紫、月白",
+   "temperament": "灵动梦幻、轻盈"
+  },
+  "voice": {
+   "timbre": "甜润灵动",
+   "singing": "擅长吟唱",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "灵动俏皮、善良",
+   "catchphrase": "看，蝴蝶来啦！",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-188.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
+ },
+ {
+  "id": 189,
+  "name": "暗影",
+  "tagline": "影随心动，无声无息",
+  "tracks": [
+   "游戏IP"
+  ],
+  "scene": "游戏IP",
+  "style": "忍者",
+  "role": "忍者刺客",
+  "ageFeel": "26岁感",
+  "dna": {
+   "faceShape": "瘦削脸",
+   "features": "忍者装、面罩、冷峻眼神",
+   "signature": "面罩与短刃",
+   "palette": "墨黑、暗红",
+   "temperament": "冷峻神秘、克制"
+  },
+  "voice": {
+   "timbre": "低沉简短",
+   "singing": "不擅长",
+   "languages": [
+    "中文"
+   ]
+  },
+  "persona": {
+   "personality": "冷峻寡言、忠诚",
+   "catchphrase": "……任务完成。",
+   "boundaries": "纯虚构形象；不接与人设冲突的代言；成片须标注 AI 生成"
+  },
+  "status": "styling",
+  "group": "场景风格扩容三期",
+  "licenseStatus": "可授权",
+  "consistency": null,
+  "portrait": "assets/portraits/star-189.webp",
+  "portraitStatus": "已生成",
+  "rights": "纯虚构·平台原创档案"
  }
 ]
