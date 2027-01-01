@@ -14,6 +14,8 @@ export function starView(star) {
     id: star.id,
     name: star.name || "",
     tracks,
+    scene: star.scene || tracks[0] || "",
+    style: star.style || "",
     role: star.role || star.track || "",
     ageFeel: star.ageFeel || star.age || "",
     gender: star.gender || "",
@@ -54,7 +56,7 @@ export function artistCardHtml(star, currentId = null) {
          <span class="dossier-eyebrow">ARTIST DOSSIER</span>
          <span class="initial">${escapeHtml(view.name[0] || "星")}</span>
        </div>`;
-  const trackLine = [view.role, view.ageFeel].filter(Boolean).join(" · ");
+  const trackLine = [view.scene, view.style, view.ageFeel].filter(Boolean).join(" · ") || view.role;
   return `<article class="artist-card${String(view.id) === String(currentId) ? " current" : ""}" data-id="${escapeHtml(view.id)}" tabindex="0">
     ${cover}
     <div class="shade"></div>
@@ -72,6 +74,7 @@ export function artistCardHtml(star, currentId = null) {
 }
 
 export function initRoster({ state, onSelect }) {
+  let styleFilter = "";
   function allTracks() {
     return unique(state.roster.flatMap((star) => starView(star).tracks));
   }
@@ -93,6 +96,22 @@ export function initRoster({ state, onSelect }) {
         renderArtists();
       });
     });
+    const styleRail = $("#styleIndex");
+    if (styleRail) {
+      const styles = unique(state.roster.map((star) => starView(star).style).filter(Boolean));
+      styleRail.innerHTML = ["", ...styles].map((style) => {
+        const count = style
+          ? state.roster.filter((star) => starView(star).style === style).length
+          : state.roster.length;
+        return `<button class="${style === styleFilter ? "on" : ""}" data-style="${escapeHtml(style)}">${escapeHtml(style || "全部风格")}<small>${count}</small></button>`;
+      }).join("");
+      $$("#styleIndex button").forEach((button) => {
+        button.addEventListener("click", () => {
+          styleFilter = button.dataset.style;
+          renderArtists();
+        });
+      });
+    }
   }
 
   function renderArtists() {
@@ -100,6 +119,7 @@ export function initRoster({ state, onSelect }) {
     const track = $("#trackFilter").value;
     const list = state.roster.filter((star) =>
       (!track || starView(star).tracks.includes(track)) &&
+      (!styleFilter || starView(star).style === styleFilter) &&
       (!query || JSON.stringify(star).includes(query)));
     const withPortrait = state.roster.filter((star) => starView(star).portrait).length;
     const countEl = $("#artistCount");
