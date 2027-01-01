@@ -46,8 +46,8 @@
   "tone": "#b23a3a",
   "safe": true,
   "categoryLabel": "姿势",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/pose-runway.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -114,8 +114,8 @@
   "tone": "#e08a3c",
   "safe": true,
   "categoryLabel": "姿势",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/pose-hands.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -131,8 +131,8 @@
   "tone": "#37474f",
   "safe": true,
   "categoryLabel": "姿势",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/pose-crossarms.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -148,8 +148,8 @@
   "tone": "#8e6cc8",
   "safe": true,
   "categoryLabel": "姿势",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/pose-spin.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -165,8 +165,8 @@
   "tone": "#7a8b6f",
   "safe": true,
   "categoryLabel": "姿势",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/pose-window.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -182,8 +182,8 @@
   "tone": "#d35400",
   "safe": true,
   "categoryLabel": "姿势",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/pose-point.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -199,8 +199,8 @@
   "tone": "#5d4037",
   "safe": true,
   "categoryLabel": "姿势",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/pose-bow.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -267,8 +267,8 @@
   "tone": "#263238",
   "safe": true,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-street.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -284,8 +284,8 @@
   "tone": "#a0522d",
   "safe": true,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-retro.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -301,8 +301,8 @@
   "tone": "#c2185b",
   "safe": true,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-stage.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -318,8 +318,8 @@
   "tone": "#d9c7a7",
   "safe": true,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-knit.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -335,8 +335,8 @@
   "tone": "#4a5d4e",
   "safe": true,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-armor.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -352,8 +352,8 @@
   "tone": "#3f51b5",
   "safe": true,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-uniform.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -369,8 +369,8 @@
   "tone": "#212121",
   "safe": true,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-leather.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -386,8 +386,8 @@
   "tone": "#f3e5f5",
   "safe": true,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-bridal.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -403,8 +403,8 @@
   "tone": "#4a148c",
   "safe": false,
   "categoryLabel": "服装",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/out-velvet.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -471,8 +471,8 @@
   "tone": "#3e2723",
   "safe": true,
   "categoryLabel": "发型",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/hair-updo.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -488,8 +488,8 @@
   "tone": "#4e342e",
   "safe": true,
   "categoryLabel": "发型",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/hair-bob.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -505,8 +505,8 @@
   "tone": "#795548",
   "safe": true,
   "categoryLabel": "发型",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/hair-bangs.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -522,8 +522,8 @@
   "tone": "#8d6e63",
   "safe": true,
   "categoryLabel": "发型",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/hair-braid.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -539,8 +539,8 @@
   "tone": "#263238",
   "safe": true,
   "categoryLabel": "发型",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/hair-wet.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -556,8 +556,8 @@
   "tone": "#5d4037",
   "safe": true,
   "categoryLabel": "发型",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/hair-twin.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -573,8 +573,8 @@
   "tone": "#90a4ae",
   "safe": true,
   "categoryLabel": "发型",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/hair-silver.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -641,8 +641,8 @@
   "tone": "#a97f35",
   "safe": true,
   "categoryLabel": "人像氛围",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/mood-palace.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -658,8 +658,8 @@
   "tone": "#b08968",
   "safe": true,
   "categoryLabel": "人像氛围",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/mood-cafe.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -675,8 +675,8 @@
   "tone": "#283593",
   "safe": true,
   "categoryLabel": "人像氛围",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/mood-stage.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -692,8 +692,8 @@
   "tone": "#78909c",
   "safe": true,
   "categoryLabel": "人像氛围",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/mood-snow.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -709,8 +709,8 @@
   "tone": "#e08a3c",
   "safe": true,
   "categoryLabel": "人像氛围",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/mood-beach.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -760,8 +760,8 @@
   "tone": "#b76e79",
   "safe": true,
   "categoryLabel": "妆容",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/makeup-guzhuang.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -777,8 +777,8 @@
   "tone": "#a0522d",
   "safe": true,
   "categoryLabel": "妆容",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/makeup-era.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -794,8 +794,8 @@
   "tone": "#c2185b",
   "safe": true,
   "categoryLabel": "妆容",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/makeup-stage.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -811,8 +811,8 @@
   "tone": "#546e7a",
   "safe": true,
   "categoryLabel": "妆容",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/makeup-cold.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -828,8 +828,8 @@
   "tone": "#e8a2b4",
   "safe": true,
   "categoryLabel": "妆容",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/makeup-sweet.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -845,8 +845,8 @@
   "tone": "#4a148c",
   "safe": true,
   "categoryLabel": "妆容",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/makeup-villain.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -896,8 +896,8 @@
   "tone": "#90a4ae",
   "safe": true,
   "categoryLabel": "配饰",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/acc-moon-necklace.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -913,8 +913,8 @@
   "tone": "#8c2f39",
   "safe": true,
   "categoryLabel": "配饰",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/acc-silk-scarf.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -930,8 +930,8 @@
   "tone": "#5d4037",
   "safe": true,
   "categoryLabel": "配饰",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/acc-tote-bag.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -947,8 +947,8 @@
   "tone": "#212121",
   "safe": true,
   "categoryLabel": "配饰",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/acc-heels.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -964,8 +964,8 @@
   "tone": "#c6a15b",
   "safe": true,
   "categoryLabel": "配饰",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/acc-glasses.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -981,8 +981,8 @@
   "tone": "#37474f",
   "safe": true,
   "categoryLabel": "配饰",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/acc-beret.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1032,8 +1032,8 @@
   "tone": "#6d5bd0",
   "safe": true,
   "categoryLabel": "美甲",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/nails-cat-eye.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1049,8 +1049,8 @@
   "tone": "#44546a",
   "safe": true,
   "categoryLabel": "美甲",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/nails-ink.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1066,8 +1066,8 @@
   "tone": "#e8a2b4",
   "safe": true,
   "categoryLabel": "美甲",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/nails-candy.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1083,8 +1083,8 @@
   "tone": "#212121",
   "safe": true,
   "categoryLabel": "美甲",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/nails-black-gold.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1134,8 +1134,8 @@
   "tone": "#d9a05b",
   "safe": true,
   "categoryLabel": "标志特征",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/sig-dimple.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1151,8 +1151,8 @@
   "tone": "#90a4ae",
   "safe": true,
   "categoryLabel": "标志特征",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/sig-silver-streak.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1168,8 +1168,8 @@
   "tone": "#8d6e63",
   "safe": true,
   "categoryLabel": "标志特征",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/sig-collarbone-mole.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1185,8 +1185,8 @@
   "tone": "#e0c9a6",
   "safe": true,
   "categoryLabel": "标志特征",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/sig-fang.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1236,8 +1236,8 @@
   "tone": "#7a8b6f",
   "safe": true,
   "categoryLabel": "场景",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/scene-courtyard.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1253,8 +1253,8 @@
   "tone": "#263238",
   "safe": true,
   "categoryLabel": "场景",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/scene-city-night.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1270,8 +1270,8 @@
   "tone": "#e08a3c",
   "safe": true,
   "categoryLabel": "场景",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/scene-liveroom.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1287,8 +1287,8 @@
   "tone": "#283593",
   "safe": true,
   "categoryLabel": "场景",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/scene-stage.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1304,8 +1304,8 @@
   "tone": "#b08968",
   "safe": true,
   "categoryLabel": "场景",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/scene-cafe.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1321,8 +1321,8 @@
   "tone": "#44546a",
   "safe": true,
   "categoryLabel": "场景",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/scene-office.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1372,8 +1372,8 @@
   "tone": "#212121",
   "safe": true,
   "categoryLabel": "道具",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/prop-sports-car.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1389,8 +1389,8 @@
   "tone": "#d9c7a7",
   "safe": true,
   "categoryLabel": "道具",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/prop-sofa.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1406,8 +1406,8 @@
   "tone": "#c6a15b",
   "safe": true,
   "categoryLabel": "道具",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/prop-microphone.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1423,8 +1423,8 @@
   "tone": "#546e7a",
   "safe": true,
   "categoryLabel": "道具",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/prop-sword.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1440,8 +1440,8 @@
   "tone": "#b08968",
   "safe": true,
   "categoryLabel": "道具",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/prop-coffee.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  },
  {
@@ -1457,8 +1457,8 @@
   "tone": "#ece7df",
   "safe": true,
   "categoryLabel": "道具",
-  "image": null,
-  "status": "待生成参考图",
+  "image": "assets/reference/prop-ring-light.webp",
+  "status": "已生成参考图",
   "rights": "平台原创条目·生成后可商用"
  }
 ]
